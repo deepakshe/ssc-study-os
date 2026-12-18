@@ -1,0 +1,1900 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#4F46E5" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <title>SSC 2026–27 Pre + Mains Study OS — Complete Exam Tracker by @dsheoran5</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+  <style>
+    body { font-family: 'Inter', system-ui, sans-serif; }
+    h1, h2, h3, h4, .font-display { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .safe-pb { padding-bottom: calc(5.2rem + env(safe-area-inset-bottom, 0px)); }
+    @media (min-width: 1024px) { .safe-pb { padding-bottom: 2.5rem; } }
+  </style>
+
+  <!-- Direct Checkout Sticky Bar (dismissible, mobile-safe above bottom nav) -->
+  <style id="checkoutStickyBarStyles">
+    #checkoutStickyBar {
+      display: none;
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 35;
+      padding: 0 10px;
+      pointer-events: none;
+    }
+    #checkoutStickyBar .emx-bar-inner {
+      pointer-events: auto;
+      max-width: 680px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 10px;
+      border-radius: 16px;
+      border: 1px solid rgba(99, 102, 241, 0.4);
+      background: rgba(11, 17, 32, 0.96);
+      color: #f1f5f9;
+      box-shadow: 0 12px 32px rgba(2, 6, 23, 0.45);
+      -webkit-backdrop-filter: blur(10px);
+      backdrop-filter: blur(10px);
+    }
+    #checkoutStickyBar .emx-bar-copy { display: none; min-width: 0; }
+    #checkoutStickyBar .emx-bar-copy .emx-kicker {
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      color: #a5b4fc;
+    }
+    #checkoutStickyBar .emx-bar-copy .emx-sub {
+      font-size: 11px;
+      font-weight: 600;
+      color: #94a3b8;
+      white-space: nowrap;
+    }
+    #checkoutStickyBar .emx-bar-btns {
+      flex: 1 1 auto;
+      min-width: 0;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    #checkoutStickyBar a.emx-cta {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 42px;
+      padding: 7px 8px;
+      border-radius: 12px;
+      font-size: 11px;
+      font-weight: 800;
+      line-height: 1.2;
+      text-align: center;
+      text-decoration: none;
+      white-space: normal;
+      transition: transform .12s ease, background .15s ease;
+    }
+    #checkoutStickyBar a.emx-cta:active { transform: scale(0.98); }
+    #checkoutStickyBar a.emx-cta-49 { background: #4f46e5; color: #ffffff; }
+    #checkoutStickyBar a.emx-cta-49:hover { background: #6366f1; }
+    #checkoutStickyBar a.emx-cta-99 { background: #f59e0b; color: #0f172a; }
+    #checkoutStickyBar a.emx-cta-99:hover { background: #fbbf24; }
+    #checkoutStickyBar button.emx-close {
+      flex: 0 0 auto;
+      width: 30px;
+      height: 30px;
+      border-radius: 9999px;
+      border: 1px solid rgba(148, 163, 184, 0.35);
+      background: rgba(30, 41, 59, 0.9);
+      color: #cbd5e1;
+      font-size: 17px;
+      font-weight: 700;
+      line-height: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+    #checkoutStickyBar button.emx-close:hover { background: #334155; color: #ffffff; }
+    @media (min-width: 640px) {
+      #checkoutStickyBar .emx-bar-copy { display: block; flex: 0 0 auto; }
+      #checkoutStickyBar .emx-bar-btns { flex: 1 1 auto; }
+      #checkoutStickyBar a.emx-cta { font-size: 13px; padding: 9px 12px; }
+    }
+    @media (min-width: 1024px) {
+      #checkoutStickyBar .emx-bar-inner { padding: 9px 12px; }
+    }
+  </style>
+
+</head>
+<body class="min-h-screen bg-[#F8FAFC] text-[#0F172A] dark:bg-[#0B1120] dark:text-slate-100 antialiased selection:bg-indigo-500/20">
+
+  <!-- ===================== 30-SECOND SMART ONBOARDING WIZARD ===================== -->
+  <div id="onboardingOverlay" class="hidden fixed inset-0 z-50 flex items-center justify-center bg-slate-900/75 backdrop-blur-sm p-3 sm:p-5 overflow-y-auto">
+    <div class="w-full max-w-xl rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-2xl overflow-hidden my-auto">
+      <!-- Top Brand Strip -->
+      <div class="bg-gradient-to-r from-indigo-600 to-indigo-500 px-5 py-4 text-white flex items-center justify-between gap-3">
+        <div>
+          <div class="text-[11px] font-bold uppercase tracking-wider text-indigo-100">100% Free Complete Prep OS</div>
+          <h2 class="text-lg sm:text-xl font-extrabold tracking-tight">Build Your Personal Study Plan</h2>
+        </div>
+        <a href="https://www.instagram.com/dsheoran5/" target="_blank" rel="noopener noreferrer" class="shrink-0 inline-flex items-center gap-1.5 rounded-full bg-white/15 hover:bg-white/25 border border-white/25 px-3 py-1.5 text-xs font-bold text-white transition">
+          <i data-lucide="instagram" class="w-3.5 h-3.5"></i> Follow @dsheoran5
+        </a>
+      </div>
+
+      <!-- Step Indicator -->
+      <div class="px-5 pt-4">
+        <div class="flex items-center justify-between text-[11px] font-bold text-slate-500 dark:text-slate-400 mb-1.5">
+          <span id="obStepLabel">Step 1 of 4 — Identity &amp; Target Exam</span>
+          <span id="obStepPct">25%</span>
+        </div>
+        <div class="h-1.5 w-full rounded-full bg-slate-100 dark:bg-slate-800 overflow-hidden">
+          <div id="obProgressBar" class="h-full bg-indigo-600 transition-all duration-300" style="width: 25%"></div>
+        </div>
+      </div>
+
+      <form id="onboardingForm" class="p-5 space-y-4">
+        <!-- STEP 1 -->
+        <div data-ob-step="1" class="ob-step space-y-3.5">
+          <div>
+            <label for="obName" class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">Aapka Naam (Your Name)</label>
+            <input id="obName" type="text" required placeholder="e.g. Rahul Verma" class="w-full rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-700 px-3.5 py-2.5 text-sm font-medium focus:border-indigo-500 focus:outline-none" />
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label for="obExam" class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">Target Exam (2026–27 Cycle)</label>
+              <select id="obExam" class="w-full rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-700 px-3 py-2.5 text-sm font-medium focus:border-indigo-500 focus:outline-none">
+                <option value="SSC CGL 2026–27">SSC CGL 2026–27 (Tier-1 + Tier-2)</option>
+                <option value="SSC CHSL 2026–27">SSC CHSL 2026–27 (Tier-1 + Tier-2)</option>
+                <option value="SSC CPO 2026–27">SSC CPO 2026–27 (Paper-1 + Paper-2)</option>
+                <option value="SSC MTS &amp; Havaldar 2026–27">SSC MTS &amp; Havaldar 2026–27</option>
+                <option value="SSC GD 2026–27">SSC GD Constable 2026–27</option>
+                <option value="SSC Selection Post / Steno 2026–27">SSC Selection Post / Steno 2026–27</option>
+                <option value="Railway NTPC / Group D 2026–27">Railway NTPC / Group D 2026–27 (CBT 1+2)</option>
+              </select>
+            </div>
+            <div>
+              <label for="obTrack" class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">Preparation Track</label>
+              <select id="obTrack" class="w-full rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-700 px-3 py-2.5 text-sm font-medium focus:border-indigo-500 focus:outline-none">
+                <option value="Pre + Mains Integrated">Pre + Mains Integrated (Tier-1 &amp; Tier-2)</option>
+                <option value="Tier-1 (Prelims) Priority">Tier-1 (Prelims) Priority</option>
+                <option value="Tier-2 (Mains) Special">Tier-2 (Mains) Special</option>
+              </select>
+            </div>
+          </div>
+          <div>
+            <label for="obDate" class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">Target Exam Date (Optional — blank = 200-Day Mission)</label>
+            <input id="obDate" type="date" class="w-full rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-700 px-3 py-2.5 text-sm font-medium focus:border-indigo-500 focus:outline-none" />
+          </div>
+          <p class="text-[11px] text-slate-500 dark:text-slate-400">Exam date blank chhodoge toh automatically 200-Day Mission countdown lag jayega.</p>
+        </div>
+
+        <!-- STEP 2 -->
+        <div data-ob-step="2" class="ob-step hidden space-y-3">
+          <div class="text-xs font-bold text-slate-700 dark:text-slate-300">Abhi Aapki Preparation Kis Stage Pe Hai?</div>
+          <div class="space-y-2.5">
+            <label class="block cursor-pointer">
+              <input type="radio" name="obStage" value="beginner" class="peer sr-only" checked />
+              <div class="rounded-2xl border-2 border-slate-200 dark:border-slate-800 peer-checked:border-indigo-600 peer-checked:bg-indigo-50/70 dark:peer-checked:bg-indigo-950/40 p-3.5 transition">
+                <div class="flex items-center justify-between">
+                  <span class="text-sm font-extrabold text-slate-900 dark:text-white">🌱 Beginner (0–30% Syllabus)</span>
+                  <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-700 dark:bg-emerald-500/20 dark:text-emerald-300">200-Day Blueprint</span>
+                </div>
+                <p class="text-xs text-slate-600 dark:text-slate-400 mt-1">Bilkul basics se Day-by-Day 200 days plan: Phase 1 Core Syllabus → Phase 2 PYQs → Phase 3 Full Mocks.</p>
+              </div>
+            </label>
+            <label class="block cursor-pointer">
+              <input type="radio" name="obStage" value="intermediate" class="peer sr-only" />
+              <div class="rounded-2xl border-2 border-slate-200 dark:border-slate-800 peer-checked:border-indigo-600 peer-checked:bg-indigo-50/70 dark:peer-checked:bg-indigo-950/40 p-3.5 transition">
+                <div class="flex items-center justify-between">
+                  <span class="text-sm font-extrabold text-slate-900 dark:text-white">⚡ Intermediate (30–75% Syllabus)</span>
+                  <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-indigo-100 text-indigo-700 dark:bg-indigo-500/20 dark:text-indigo-300">3h Syllabus + Revision</span>
+                </div>
+                <p class="text-xs text-slate-600 dark:text-slate-400 mt-1">Daily 3h flexible syllabus completion + Structured Revision Timetable (Vocab, Maths Formulas, GS/Static + Sectional Mocks).</p>
+              </div>
+            </label>
+            <label class="block cursor-pointer">
+              <input type="radio" name="obStage" value="final" class="peer sr-only" />
+              <div class="rounded-2xl border-2 border-slate-200 dark:border-slate-800 peer-checked:border-indigo-600 peer-checked:bg-indigo-50/70 dark:peer-checked:bg-indigo-950/40 p-3.5 transition">
+                <div class="flex items-center justify-between">
+                  <span class="text-sm font-extrabold text-slate-900 dark:text-white">🔥 Final Phase (75%+ / Exam Near)</span>
+                  <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-amber-100 text-amber-800 dark:bg-amber-500/20 dark:text-amber-300">Mocks + YT Marathons</span>
+                </div>
+                <p class="text-xs text-slate-600 dark:text-slate-400 mt-1">Full Mock + 60-Min Deep Analysis Protocol + High-Speed YouTube One-Shot Revision + Mistake Elimination.</p>
+              </div>
+            </label>
+          </div>
+        </div>
+
+        <!-- STEP 3 -->
+        <div data-ob-step="3" class="ob-step hidden space-y-3.5">
+          <div>
+            <label for="obBatch" class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">Koi Coaching / Online Batch Liya Hai?</label>
+            <select id="obBatch" class="w-full rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-700 px-3 py-2.5 text-sm font-medium focus:border-indigo-500 focus:outline-none">
+              <option value="Self Study / YouTube">Self Study / Free YouTube</option>
+              <option value="Aditya Ranjan Sir (RG Vikramjeet / New Batch)">Aditya Ranjan Sir (RG Vikramjeet / New Batch)</option>
+              <option value="Careerwill (Rakesh Yadav / Gagan Pratap / Gopal Sir)">Careerwill App Batch</option>
+              <option value="RWA (Rojgar with Ankit)">RWA (Rojgar with Ankit)</option>
+              <option value="PW (Physics Wallah SSC Wallah)">PW (Physics Wallah / SSC Wallah)</option>
+              <option value="Vidyagram / Vidyakul">Vidyagram / Vidyakul</option>
+              <option value="Abhinay Maths / KD Live (Neetu Ma'am)">Abhinay Maths / KD Live (Neetu Ma'am)</option>
+              <option value="Parmar SSC + Mixed Teachers">Parmar SSC + Mixed Teachers</option>
+              <option value="Custom">Other / Custom Batch Name</option>
+            </select>
+          </div>
+          <div id="obCustomBatchWrap" class="hidden">
+            <label for="obCustomBatch" class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">Apne Batch / Teacher Ka Naam Likho</label>
+            <input id="obCustomBatch" type="text" placeholder="e.g. Aditya Ranjan Maths VOD + Parmar GK" class="w-full rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-700 px-3.5 py-2.5 text-sm focus:border-indigo-500 focus:outline-none" />
+          </div>
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label for="obBatchHrs" class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">Daily Batch Class Hours</label>
+              <select id="obBatchHrs" class="w-full rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-700 px-3 py-2.5 text-sm font-medium focus:border-indigo-500 focus:outline-none">
+                <option value="0">0 hrs (Self Study Only)</option>
+                <option value="2">2 hrs / day</option>
+                <option value="3" selected>3 hrs / day</option>
+                <option value="4">4 hrs / day</option>
+                <option value="5">5 hrs / day</option>
+              </select>
+            </div>
+            <div>
+              <label for="obShift" class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">Preferred Study Shift</label>
+              <select id="obShift" class="w-full rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-700 px-3 py-2.5 text-sm font-medium focus:border-indigo-500 focus:outline-none">
+                <option value="Morning (6 AM Start)">Morning (6 AM Start)</option>
+                <option value="Daytime (9 AM Start)" selected>Daytime (9 AM Start)</option>
+                <option value="Night Owl (Late Night)">Night Owl (Late Night)</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- STEP 4 -->
+        <div data-ob-step="4" class="ob-step hidden space-y-3.5">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label for="obWeak" class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">Sabse Weak Subject</label>
+              <select id="obWeak" class="w-full rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-700 px-3 py-2.5 text-sm font-medium focus:border-indigo-500 focus:outline-none">
+                <option value="Quantitative Aptitude (Maths)">Quantitative Aptitude (Maths)</option>
+                <option value="General Awareness & Static GK">General Awareness &amp; Static GK</option>
+                <option value="English Comprehension">English Comprehension</option>
+                <option value="General Intelligence (Reasoning)">General Intelligence (Reasoning)</option>
+              </select>
+            </div>
+            <div>
+              <label for="obHours" class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">Total Daily Study Goal</label>
+              <select id="obHours" class="w-full rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-700 px-3 py-2.5 text-sm font-medium focus:border-indigo-500 focus:outline-none">
+                <option value="4">4 Hours (College / Job)</option>
+                <option value="6">6 Hours (Balanced)</option>
+                <option value="8" selected>8 Hours (Full-Time Aspirant)</option>
+                <option value="10">10+ Hours (Ranker Mode)</option>
+              </select>
+            </div>
+          </div>
+          <div class="rounded-2xl bg-indigo-50 dark:bg-indigo-950/40 border border-indigo-200 dark:border-indigo-500/30 p-3.5 text-xs text-slate-700 dark:text-slate-300 leading-relaxed">
+            <strong>Free Community Gift:</strong> Ye poora SSC Study OS bilkul free hai. Daily Static GK tricks, short notes aur free study updates ke liye Instagram pe <a href="https://www.instagram.com/dsheoran5/" target="_blank" rel="noopener noreferrer" class="font-extrabold text-indigo-600 dark:text-indigo-400 underline">@dsheoran5 ko follow</a> zaroor kar lena!
+          </div>
+        </div>
+
+        <!-- Wizard Navigation Buttons -->
+        <div class="pt-2 flex items-center justify-between gap-2 border-t border-slate-100 dark:border-slate-800">
+          <button type="button" id="obPrevBtn" class="invisible px-4 py-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-xs font-bold text-slate-700 dark:text-slate-200 transition">← Back</button>
+          <div class="flex items-center gap-2">
+            <button type="button" id="obNextBtn" class="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs sm:text-sm font-extrabold shadow-md shadow-indigo-500/20 transition">Next →</button>
+            <button type="submit" id="obSubmitBtn" class="hidden px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-extrabold shadow-md shadow-emerald-500/20 transition">Launch My Study OS 🚀</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===================== DESKTOP SIDEBAR + MAIN SHELL ===================== -->
+  <div class="min-h-screen lg:flex">
+    <!-- Desktop Left Sidebar (Strict 4 Destinations — Zero Scatter) -->
+    <aside class="hidden lg:flex lg:w-64 lg:flex-col lg:fixed lg:inset-y-0 border-r border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 z-30">
+      <div class="p-5 border-b border-slate-100 dark:border-slate-800">
+        <div class="flex items-center gap-3">
+          <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-600 text-white font-display font-extrabold text-sm shadow-md shadow-indigo-500/25">OS</div>
+          <div class="min-w-0">
+            <div class="font-display font-extrabold text-sm text-slate-900 dark:text-white truncate">SSC 2026–27 Study OS</div>
+            <div id="sideExamBadge" class="text-[11px] font-semibold text-indigo-600 dark:text-indigo-400 truncate">Complete Prep Hub</div>
+          </div>
+        </div>
+      </div>
+
+      <nav class="flex-1 p-3 space-y-1.5" aria-label="Desktop Navigation">
+        <button type="button" data-nav="today" class="nav-btn w-full flex items-center gap-3 rounded-xl px-3.5 py-2.5 text-sm font-bold transition">
+          <i data-lucide="calendar-check" class="w-4 h-4"></i> Today's Plan
+        </button>
+        <button type="button" data-nav="syllabus" class="nav-btn w-full flex items-center gap-3 rounded-xl px-3.5 py-2.5 text-sm font-bold transition">
+          <i data-lucide="book-open-check" class="w-4 h-4"></i> Syllabus &amp; 200d
+        </button>
+        <button type="button" data-nav="mocks" class="nav-btn w-full flex items-center gap-3 rounded-xl px-3.5 py-2.5 text-sm font-bold transition">
+          <i data-lucide="bar-chart-3" class="w-4 h-4"></i> Mocks &amp; YT Lab
+        </button>
+        <button type="button" data-nav="arena" class="nav-btn w-full flex items-center gap-3 rounded-xl px-3.5 py-2.5 text-sm font-bold transition">
+          <i data-lucide="trophy" class="w-4 h-4"></i> Topper Arena
+        </button>
+      </nav>
+
+      <!-- Sidebar Clean Follow Card -->
+      <div class="p-4 border-t border-slate-100 dark:border-slate-800 space-y-2.5">
+        <a href="https://www.instagram.com/dsheoran5/" target="_blank" rel="noopener noreferrer" class="block rounded-2xl bg-gradient-to-br from-indigo-600 to-purple-600 p-3.5 text-white hover:opacity-95 transition shadow-md shadow-indigo-500/20">
+          <div class="flex items-center justify-between">
+            <span class="text-[10px] font-extrabold uppercase tracking-wider text-indigo-100">Free Prep Community</span>
+            <i data-lucide="instagram" class="w-4 h-4"></i>
+          </div>
+          <div class="text-xs font-extrabold mt-1">Follow @dsheoran5 ↗</div>
+          <div class="text-[11px] text-indigo-100 mt-0.5">Daily Static GK Tricks &amp; Free Notes</div>
+        </a>
+        <button type="button" id="sideEditProfileBtn" class="w-full flex items-center justify-center gap-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 py-2 text-xs font-bold text-slate-700 dark:text-slate-300 transition">
+          <i data-lucide="sliders-horizontal" class="w-3.5 h-3.5"></i> Edit Profile / Stage
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Right Column -->
+    <div class="flex-1 lg:pl-64 flex flex-col min-w-0">
+      <!-- Top Sticky Utility Bar (Visible & Tasteful Follow Pill on Top!) -->
+      <header class="sticky top-0 z-30 border-b border-slate-200/80 dark:border-slate-800 bg-white/95 dark:bg-slate-900/95 backdrop-blur">
+        <div class="mx-auto max-w-6xl px-3 sm:px-6 py-2.5 flex flex-wrap items-center justify-between gap-2">
+          <!-- Left: User Greeting + Mobile Brand -->
+          <div class="flex items-center gap-2.5 min-w-0">
+            <div class="lg:hidden flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-indigo-600 text-white font-display font-extrabold text-xs">OS</div>
+            <div class="min-w-0">
+              <div class="flex items-center gap-2 flex-wrap">
+                <h1 id="topGreeting" class="text-sm sm:text-base font-extrabold text-slate-900 dark:text-white truncate">SSC 2026–27 Pre + Mains OS</h1>
+                <span id="topStageBadge" class="text-[10px] font-extrabold uppercase tracking-wider px-2 py-0.5 rounded-full bg-indigo-100 text-indigo-700 dark:bg-indigo-500/20 dark:text-indigo-300">Beginner</span>
+              </div>
+              <p id="topSubline" class="text-[11px] text-slate-500 dark:text-slate-400 truncate">Pre + Mains (Tier-1 &amp; Tier-2) • Maths • Reas • Eng • GS • Computer</p>
+            </div>
+          </div>
+
+          <!-- Right: Prominent Tasteful Instagram Follow Pill + Controls -->
+          <div class="flex items-center gap-1.5 sm:gap-2 flex-wrap">
+            <a href="https://www.instagram.com/dsheoran5/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full bg-gradient-to-r from-indigo-600 to-fuchsia-600 hover:opacity-95 px-3 py-1.5 text-[11px] font-extrabold text-white shadow-sm transition">
+              <i data-lucide="instagram" class="w-3.5 h-3.5 shrink-0"></i>
+              <span>Free Tool • Please Follow @dsheoran5</span>
+            </a>
+
+            <button type="button" id="openSyncBtn" title="Auto-Save & Device Sync" class="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 dark:bg-emerald-500/15 border border-emerald-200 dark:border-emerald-500/30 px-2.5 py-1.5 text-[11px] font-bold text-emerald-700 dark:text-emerald-300 transition">
+              <span class="h-2 w-2 rounded-full bg-emerald-500"></span>
+              <span id="savePillText">Saved</span>
+            </button>
+
+            <button type="button" id="themeToggleBtn" title="Toggle Dark/Light Mode" class="p-2 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition">
+              <i data-lucide="moon" class="w-4 h-4"></i>
+            </button>
+
+            <button type="button" id="topEditProfileBtn" title="Edit Profile / Exam / Batch" class="lg:hidden p-2 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">
+              <i data-lucide="sliders-horizontal" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <!-- ===================== MAIN CONTENT VIEWS ===================== -->
+      <main class="mx-auto w-full max-w-6xl px-3 sm:px-6 py-5 safe-pb space-y-5">
+
+        <!-- VIEW 1: TODAY'S PLAN -->
+        <section id="view-today" class="app-view space-y-5">
+          <!-- Top Bento KPI Row -->
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-3">
+            <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-4 shadow-sm">
+              <div class="text-[11px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">Exam Countdown</div>
+              <div id="kpiDaysLeft" class="text-2xl sm:text-3xl font-display font-extrabold text-indigo-600 dark:text-indigo-400 mt-1 tabular-nums">200d</div>
+              <div id="kpiExamName" class="text-[11px] font-semibold text-slate-500 dark:text-slate-400 mt-0.5 truncate">SSC CGL 2026</div>
+            </div>
+
+            <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-4 shadow-sm">
+              <div class="text-[11px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">Overall Syllabus</div>
+              <div id="kpiSyllabusPct" class="text-2xl sm:text-3xl font-display font-extrabold text-emerald-600 dark:text-emerald-400 mt-1 tabular-nums">0%</div>
+              <div id="kpiSyllabusSub" class="text-[11px] font-semibold text-slate-500 dark:text-slate-400 mt-0.5">0 / 0 chapters</div>
+            </div>
+
+            <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-4 shadow-sm">
+              <div class="text-[11px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">Today's Progress</div>
+              <div id="kpiTodayPct" class="text-2xl sm:text-3xl font-display font-extrabold text-slate-900 dark:text-white mt-1 tabular-nums">0%</div>
+              <div id="kpiTodaySub" class="text-[11px] font-semibold text-slate-500 dark:text-slate-400 mt-0.5">0 / 0 tasks done</div>
+            </div>
+
+            <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-4 shadow-sm">
+              <div class="text-[11px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">Rank &amp; Coins</div>
+              <div class="flex items-baseline gap-2 mt-1">
+                <span id="kpiRank" class="text-2xl sm:text-3xl font-display font-extrabold text-amber-500 tabular-nums">#10</span>
+                <span id="kpiCoins" class="text-xs font-extrabold text-amber-600 dark:text-amber-300 tabular-nums">0 🪙</span>
+              </div>
+              <div id="kpiStreak" class="text-[11px] font-semibold text-slate-500 dark:text-slate-400 mt-0.5">0-day streak</div>
+            </div>
+          </div>
+
+          <!-- Stage-Aware Strategy Banner + Focus Timer -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+            <!-- Left 8 cols: Auto-Generated Stage To-Do List + Batch Tracker -->
+            <div class="lg:col-span-8 space-y-4">
+              <div class="rounded-2xl bg-indigo-600 text-white p-4 sm:p-5 shadow-md shadow-indigo-500/20">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <div>
+                    <span id="stageBannerPill" class="inline-block text-[10px] font-extrabold uppercase tracking-wider bg-white/20 px-2.5 py-0.5 rounded-full">Personalized Mode</span>
+                    <h2 id="stageBannerTitle" class="text-base sm:text-lg font-extrabold mt-1">Your Smart Daily Blueprint</h2>
+                  </div>
+                  <button type="button" id="regenPlanBtn" class="px-3 py-1.5 rounded-xl bg-white/15 hover:bg-white/25 text-xs font-bold transition">Reset Today's Plan</button>
+                </div>
+                <p id="stageBannerDesc" class="text-xs sm:text-sm text-indigo-100 mt-1.5 leading-relaxed"></p>
+              </div>
+
+              <!-- Coaching Batch Daily Box (shown when batchHrs > 0) -->
+              <div id="batchCard" class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-4 shadow-sm space-y-2.5">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <div>
+                    <div class="text-[10px] font-extrabold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">Active Coaching / Batch Integration</div>
+                    <h3 id="batchTitle" class="text-sm font-extrabold text-slate-900 dark:text-white mt-0.5">Batch Daily Checklist</h3>
+                  </div>
+                  <span id="batchHoursBadge" class="text-xs font-bold px-2.5 py-1 rounded-full bg-indigo-50 dark:bg-indigo-500/15 text-indigo-700 dark:text-indigo-300">3 hrs/day</span>
+                </div>
+                <div id="batchChecklist" class="grid grid-cols-1 sm:grid-cols-3 gap-2"></div>
+              </div>
+
+              <!-- Dynamic Daily To-Do List (Editable Time + Add Custom Task) -->
+              <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-4 sm:p-5 shadow-sm space-y-3">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <div>
+                    <h3 class="text-sm sm:text-base font-extrabold text-slate-900 dark:text-white">Today's Actionable To-Do List</h3>
+                    <p class="text-[11px] text-slate-500 dark:text-slate-400">Apne time ke hisaab se koi bhi task add/delete kar sakte ho — har tick pe XP + Coins milenge!</p>
+                  </div>
+                </div>
+                <div id="todayTasksList" class="space-y-2"></div>
+
+                <!-- Add Custom Task -->
+                <form id="addTaskForm" class="pt-3 border-t border-slate-100 dark:border-slate-800 grid grid-cols-1 sm:grid-cols-12 gap-2">
+                  <input id="newTaskTime" type="text" placeholder="Time (e.g. 7–8 PM)" class="sm:col-span-3 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-700 px-3 py-2 text-xs focus:border-indigo-500 focus:outline-none" />
+                  <input id="newTaskTitle" type="text" required placeholder="Add custom task (e.g. 50 Percentage PYQs)" class="sm:col-span-5 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-700 px-3 py-2 text-xs focus:border-indigo-500 focus:outline-none" />
+                  <select id="newTaskTag" class="sm:col-span-2 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-700 px-2 py-2 text-xs focus:border-indigo-500 focus:outline-none">
+                    <option value="Maths">Maths</option>
+                    <option value="Reasoning">Reasoning</option>
+                    <option value="English">English</option>
+                    <option value="GS/Static">GS/Static</option>
+                    <option value="Revision">Revision</option>
+                    <option value="Mock">Mock</option>
+                  </select>
+                  <button type="submit" class="sm:col-span-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-extrabold py-2 transition">+ Add</button>
+                </form>
+              </div>
+            </div>
+
+            <!-- Right 4 cols: Focus Study Timer + Quick Revision Protocol -->
+            <div class="lg:col-span-4 space-y-4">
+              <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-4 sm:p-5 shadow-sm space-y-3">
+                <div class="flex items-center justify-between">
+                  <h3 class="text-sm font-extrabold text-slate-900 dark:text-white flex items-center gap-1.5">
+                    <i data-lucide="timer" class="w-4 h-4 text-indigo-600 dark:text-indigo-400"></i> Deep Focus Timer
+                  </h3>
+                  <span id="timerStateTag" class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">Ready</span>
+                </div>
+                <div class="text-center py-2">
+                  <div id="timerDisplay" class="text-4xl font-display font-extrabold text-slate-900 dark:text-white tabular-nums tracking-tight">50:00</div>
+                  <div id="timerPresetLabel" class="text-xs text-slate-500 dark:text-slate-400 mt-1">Deep Study Block (50 min)</div>
+                </div>
+                <div class="h-1.5 w-full rounded-full bg-slate-100 dark:bg-slate-800 overflow-hidden">
+                  <div id="timerBar" class="h-full bg-indigo-600 transition-all duration-300" style="width: 100%"></div>
+                </div>
+                <div class="flex flex-wrap justify-center gap-1.5">
+                  <button type="button" data-t-sec="1500" data-t-lbl="Pomodoro Sprint (25m)" class="t-preset px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-indigo-100 dark:hover:bg-indigo-900/40 text-[11px] font-bold">25m</button>
+                  <button type="button" data-t-sec="3000" data-t-lbl="Deep Study Block (50m)" class="t-preset px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-indigo-100 dark:hover:bg-indigo-900/40 text-[11px] font-bold">50m</button>
+                  <button type="button" data-t-sec="3600" data-t-lbl="SSC Tier-1 Full Mock (60m)" class="t-preset px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-indigo-100 dark:hover:bg-indigo-900/40 text-[11px] font-bold">60m Mock</button>
+                  <button type="button" data-t-sec="10800" data-t-lbl="3-Hr Syllabus Block" class="t-preset px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-indigo-100 dark:hover:bg-indigo-900/40 text-[11px] font-bold">3h Syllabus</button>
+                </div>
+                <div class="flex gap-2">
+                  <button type="button" id="timerToggleBtn" class="flex-1 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-extrabold py-2.5 transition">Start Focus</button>
+                  <button type="button" id="timerResetBtn" class="px-3.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-xs font-bold">Reset</button>
+                </div>
+              </div>
+
+              <!-- Stage-Specific Golden Rules Card -->
+              <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-4 shadow-sm space-y-2.5">
+                <h3 class="text-sm font-extrabold text-slate-900 dark:text-white flex items-center gap-1.5">
+                  <i data-lucide="sparkles" class="w-4 h-4 text-emerald-500"></i> Your Stage Rules
+                </h3>
+                <ul id="stageRulesList" class="space-y-2 text-xs text-slate-600 dark:text-slate-300 leading-relaxed"></ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW 2: COMPLETE A-TO-Z SYLLABUS + 200-DAY ROADMAP -->
+        <section id="view-syllabus" class="app-view hidden space-y-5">
+          <!-- Sub-toggle inside Syllabus (keeps top nav clean!) -->
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <div class="inline-flex rounded-xl bg-slate-200/70 dark:bg-slate-800 p-1">
+              <button type="button" data-syl-mode="chapters" class="syl-mode-btn px-3.5 py-1.5 rounded-lg text-xs font-extrabold transition">A-to-Z Syllabus Tracker</button>
+              <button type="button" data-syl-mode="roadmap" class="syl-mode-btn px-3.5 py-1.5 rounded-lg text-xs font-extrabold transition">200-Day Foundation Plan</button>
+            </div>
+            <div class="text-xs font-bold text-slate-600 dark:text-slate-400">Tap any chapter to cycle: <span class="text-slate-500">Pending</span> → <span class="text-indigo-600 dark:text-indigo-400">Done</span> → <span class="text-emerald-600 dark:text-emerald-400">Revised ✓</span></div>
+          </div>
+
+          <!-- Mode A: Subject-wise Complete Syllabus -->
+          <div id="sylChaptersWrap" class="space-y-4">
+            <div id="subjectFilterBar" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1"></div>
+            <div id="subjectProgressCards" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5"></div>
+            <div id="chaptersGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-2.5"></div>
+          </div>
+
+          <!-- Mode B: 200-Day Day-by-Day Beginner Roadmap -->
+          <div id="sylRoadmapWrap" class="hidden space-y-4">
+            <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-4 sm:p-5 shadow-sm">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div>
+                  <h2 class="text-base font-extrabold text-slate-900 dark:text-white">200-Day Zero-to-Selection Blueprint</h2>
+                  <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Har din tick karte jao — Maths, Reasoning, English, GS &amp; Static GK sab balanced cover hoga!</p>
+                </div>
+                <span id="roadmapProgressBadge" class="text-xs font-extrabold px-3 py-1 rounded-full bg-emerald-100 text-emerald-700 dark:bg-emerald-500/20 dark:text-emerald-300">0 / 200 Days</span>
+              </div>
+              <div class="mt-3 flex flex-wrap gap-1.5" id="roadmapPhasePills"></div>
+            </div>
+            <div id="roadmapDaysGrid" class="grid grid-cols-1 md:grid-cols-2 gap-3"></div>
+          </div>
+        </section>
+
+        <!-- VIEW 3: MOCKS, MISTAKES & YOUTUBE REVISION LAB -->
+        <section id="view-mocks" class="app-view hidden space-y-5">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+            <!-- Left 7 cols: Mock Score Logger + Growth Chart -->
+            <div class="lg:col-span-7 space-y-4">
+              <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-4 sm:p-5 shadow-sm space-y-3">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <h2 class="text-sm sm:text-base font-extrabold text-slate-900 dark:text-white">Pre (Tier-1 /200) &amp; Mains (Tier-2 /390) Mock Tracker</h2>
+                  <span id="avgMockBadge" class="text-xs font-extrabold text-indigo-600 dark:text-indigo-400">Avg: --%</span>
+                </div>
+                <div class="relative h-60">
+                  <canvas id="mockChart"></canvas>
+                </div>
+                <form id="mockForm" class="pt-3 border-t border-slate-100 dark:border-slate-800 space-y-2">
+                  <div class="grid grid-cols-2 sm:grid-cols-6 gap-2">
+                    <select id="mkTier" class="col-span-1 sm:col-span-2 rounded-xl bg-indigo-50 dark:bg-indigo-950/50 border border-indigo-200 dark:border-indigo-500/40 px-2.5 py-2 text-xs font-extrabold text-indigo-700 dark:text-indigo-300 focus:outline-none">
+                      <option value="tier1">Tier-1 Pre (/200)</option>
+                      <option value="tier2">Tier-2 Mains (/390)</option>
+                    </select>
+                    <input id="mkName" type="text" required placeholder="Mock #1" class="col-span-1 sm:col-span-4 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-700 px-3 py-2 text-xs focus:border-indigo-500 focus:outline-none" />
+                  </div>
+                  <div class="grid grid-cols-2 sm:grid-cols-5 gap-2">
+                    <input id="mkMath" type="number" step="0.5" min="0" max="90" required placeholder="Maths /50" class="rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-700 px-2.5 py-2 text-xs focus:border-indigo-500 focus:outline-none" />
+                    <input id="mkReas" type="number" step="0.5" min="0" max="90" required placeholder="Reas /50" class="rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-700 px-2.5 py-2 text-xs focus:border-indigo-500 focus:outline-none" />
+                    <input id="mkEng" type="number" step="0.5" min="0" max="135" required placeholder="Eng /50" class="rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-700 px-2.5 py-2 text-xs focus:border-indigo-500 focus:outline-none" />
+                    <input id="mkGk" type="number" step="0.5" min="0" max="75" required placeholder="GK /50" class="rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-700 px-2.5 py-2 text-xs focus:border-indigo-500 focus:outline-none" />
+                    <input id="mkComp" type="number" step="0.5" min="0" max="60" placeholder="Comp /60 (Opt)" class="hidden col-span-2 sm:col-span-1 rounded-xl bg-amber-50 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-500/40 px-2.5 py-2 text-xs focus:border-amber-500 focus:outline-none" />
+                  </div>
+                  <button type="submit" class="w-full rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-extrabold py-2.5 transition">+ Log Pre / Mains Mock Score</button>
+                </form>
+                <div id="mockHistoryList" class="space-y-1.5 max-h-44 overflow-y-auto pr-1"></div>
+              </div>
+
+              <!-- Mistake Notebook -->
+              <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-4 sm:p-5 shadow-sm space-y-3">
+                <h3 class="text-sm sm:text-base font-extrabold text-slate-900 dark:text-white">Silly Mistake &amp; Weak-Concept Notebook</h3>
+                <form id="mistakeForm" class="flex flex-col sm:flex-row gap-2">
+                  <select id="errSubj" class="rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-700 px-3 py-2 text-xs font-bold">
+                    <option value="Maths">Maths</option>
+                    <option value="Reasoning">Reasoning</option>
+                    <option value="English">English</option>
+                    <option value="GS / Static">GS / Static</option>
+                  </select>
+                  <input id="errNote" type="text" required placeholder="Write exact wrong concept / formula / trap..." class="flex-1 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-700 px-3 py-2 text-xs focus:border-indigo-500 focus:outline-none" />
+                  <button type="submit" class="px-4 py-2 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-xs font-extrabold transition">Log</button>
+                </form>
+                <div id="mistakeList" class="space-y-2 max-h-56 overflow-y-auto pr-1"></div>
+              </div>
+            </div>
+
+            <!-- Right 5 cols: In-App YouTube Revision Player (Paste Any Link & Track!) -->
+            <div class="lg:col-span-5 space-y-4">
+              <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-4 sm:p-5 shadow-sm space-y-3">
+                <div>
+                  <h3 class="text-sm sm:text-base font-extrabold text-slate-900 dark:text-white flex items-center gap-1.5">
+                    <i data-lucide="youtube" class="w-4 h-4 text-rose-500"></i> YouTube Revision Tracker
+                  </h3>
+                  <p class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">Koi bhi YouTube revision marathon ya batch video link paste karo — yahin play hoga aur real watch-time track karega (tab switch pe auto-pause!).</p>
+                </div>
+                <form id="ytAddForm" class="space-y-2">
+                  <input id="ytUrl" type="url" required placeholder="Paste YouTube URL (watch?v=... / youtu.be/...)" class="w-full rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-700 px-3 py-2 text-xs focus:border-indigo-500 focus:outline-none" />
+                  <div class="flex gap-2">
+                    <input id="ytTitle" type="text" placeholder="Title (e.g. Aditya Ranjan Geometry One Shot)" class="flex-1 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-700 px-3 py-2 text-xs focus:border-indigo-500 focus:outline-none" />
+                    <button type="submit" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-extrabold transition">▶ Play</button>
+                  </div>
+                </form>
+                <div id="ytSavedList" class="space-y-2 max-h-72 overflow-y-auto pr-1"></div>
+              </div>
+
+              <!-- 60-Min Mock Analysis Protocol -->
+              <div class="rounded-2xl bg-amber-50 dark:bg-amber-500/10 border border-amber-200 dark:border-amber-500/30 p-4 space-y-1.5 text-xs text-amber-950 dark:text-amber-200">
+                <div class="font-extrabold text-amber-800 dark:text-amber-300">60-Min Pro Mock Analysis Formula</div>
+                <p>1. <strong>Unattempted Qs (20m):</strong> Khud solve karo bina solution dekhe — weak chapters note karo.</p>
+                <p>2. <strong>Wrong Qs (20m):</strong> Silly mistake thi ya concept gap? Upar Mistake Notebook me daalo.</p>
+                <p>3. <strong>Slow Correct Qs (20m):</strong> Jo Q >60 sec me hua, uska short trick/ratio approach seekho.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW 4: ALL-INDIA TOPPER ARENA & REWARD SHOP -->
+        <section id="view-arena" class="app-view hidden space-y-5">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+            <div class="lg:col-span-7 space-y-4">
+              <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-4 sm:p-5 shadow-sm space-y-3">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <div>
+                    <h2 class="text-base font-extrabold text-slate-900 dark:text-white flex items-center gap-1.5">
+                      <i data-lucide="trophy" class="w-4 h-4 text-amber-500"></i> All-India Topper Daily Competition
+                    </h2>
+                    <p class="text-[11px] text-slate-500 dark:text-slate-400">Daily tasks, syllabus chapters, mock analysis aur YouTube watch-time se Top 10 Rankers ko beat karo!</p>
+                  </div>
+                  <span id="arenaMyPts" class="text-xs font-extrabold px-3 py-1 rounded-full bg-indigo-100 text-indigo-700 dark:bg-indigo-500/20 dark:text-indigo-300 tabular-nums">0 pts</span>
+                </div>
+                <div id="arenaLeaderboard" class="space-y-2"></div>
+              </div>
+
+              <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-4 sm:p-5 shadow-sm space-y-3">
+                <h3 class="text-sm font-extrabold text-slate-900 dark:text-white">Unlockable Badges</h3>
+                <div id="arenaBadges" class="grid grid-cols-2 sm:grid-cols-3 gap-2.5"></div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-5 space-y-4">
+              <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-4 sm:p-5 shadow-sm space-y-3">
+                <div class="flex items-center justify-between">
+                  <div>
+                    <h3 class="text-sm font-extrabold text-slate-900 dark:text-white">Guilt-Free Reward Shop</h3>
+                    <p class="text-[11px] text-slate-500 dark:text-slate-400">Padhai se Coins kamao aur apne breaks unlock karo!</p>
+                  </div>
+                  <span id="shopCoinsBadge" class="text-sm font-black text-amber-600 dark:text-amber-300 tabular-nums">0 🪙</span>
+                </div>
+                <div id="shopList" class="space-y-2"></div>
+                <form id="addRewardForm" class="pt-2 border-t border-slate-100 dark:border-slate-800 flex gap-2">
+                  <input id="newRewTitle" type="text" required placeholder="Custom reward..." class="flex-1 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-700 px-3 py-2 text-xs focus:border-indigo-500 focus:outline-none" />
+                  <input id="newRewCost" type="number" min="50" max="5000" value="200" class="w-16 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-700 px-2 py-2 text-xs font-bold text-center" />
+                  <button type="submit" class="px-3 py-2 rounded-xl bg-amber-500 hover:bg-amber-600 text-white text-xs font-extrabold">Add</button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <!-- ===================== MOBILE FIXED 4-ICON BOTTOM BAR ===================== -->
+  <nav class="lg:hidden fixed bottom-0 inset-x-0 z-40 border-t border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-slate-900/95 backdrop-blur px-2 py-1.5" aria-label="Mobile Navigation">
+    <div class="grid grid-cols-4 gap-1 max-w-md mx-auto">
+      <button type="button" data-nav="today" class="mob-nav-btn flex flex-col items-center justify-center py-1.5 rounded-xl text-[10px] font-bold transition">
+        <i data-lucide="calendar-check" class="w-5 h-5 mb-0.5"></i> Today
+      </button>
+      <button type="button" data-nav="syllabus" class="mob-nav-btn flex flex-col items-center justify-center py-1.5 rounded-xl text-[10px] font-bold transition">
+        <i data-lucide="book-open-check" class="w-5 h-5 mb-0.5"></i> Syllabus
+      </button>
+      <button type="button" data-nav="mocks" class="mob-nav-btn flex flex-col items-center justify-center py-1.5 rounded-xl text-[10px] font-bold transition">
+        <i data-lucide="bar-chart-3" class="w-5 h-5 mb-0.5"></i> Mocks/YT
+      </button>
+      <button type="button" data-nav="arena" class="mob-nav-btn flex flex-col items-center justify-center py-1.5 rounded-xl text-[10px] font-bold transition">
+        <i data-lucide="trophy" class="w-5 h-5 mb-0.5"></i> Arena
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===================== IN-APP YOUTUBE REVISION PLAYER MODAL ===================== -->
+  <div id="ytModal" class="hidden fixed inset-0 z-50 flex items-center justify-center bg-slate-950/85 backdrop-blur-sm p-3">
+    <div class="w-full max-w-3xl rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 overflow-hidden shadow-2xl">
+      <div class="px-4 py-3 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between gap-2">
+        <div class="min-w-0">
+          <div id="ytModalTitle" class="text-sm font-extrabold truncate">Revision Video</div>
+          <div id="ytModalState" class="text-[11px] font-bold text-indigo-600 dark:text-indigo-400">Loading player...</div>
+        </div>
+        <div class="flex items-center gap-2 shrink-0">
+          <span id="ytModalWatch" class="text-xs font-black text-emerald-600 dark:text-emerald-400 tabular-nums">00:00</span>
+          <button type="button" id="closeYtModalBtn" class="px-3 py-1.5 rounded-lg bg-rose-100 dark:bg-rose-500/20 text-rose-700 dark:text-rose-300 text-xs font-extrabold">Close</button>
+        </div>
+      </div>
+      <div class="relative w-full bg-black" style="padding-top: 56.25%;">
+        <div id="ytMount" class="absolute inset-0 w-full h-full"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== SYNC & AUTO-SAVE MODAL ===================== -->
+  <div id="syncModal" class="hidden fixed inset-0 z-50 flex items-center justify-center bg-slate-950/75 backdrop-blur-sm p-4">
+    <div class="w-full max-w-md rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-5 space-y-3.5 shadow-2xl">
+      <div class="flex items-center justify-between">
+        <h3 class="text-base font-extrabold">Auto-Save &amp; Phone ↔ Laptop Sync</h3>
+        <button type="button" id="closeSyncBtn" class="text-slate-400 hover:text-slate-600 font-bold">✕</button>
+      </div>
+      <p class="text-xs text-slate-500 dark:text-slate-400">Progress automatically saves in localStorage + IndexedDB. Doosre device pe shift karne ke liye Sync Code copy/paste karo.</p>
+      <div class="grid grid-cols-2 gap-2">
+        <button type="button" id="copySyncBtn" class="rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-extrabold py-2.5">Copy Sync Code</button>
+        <button type="button" id="downloadJsonBtn" class="rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-200 text-xs font-extrabold py-2.5">Download Backup</button>
+      </div>
+      <div class="flex items-center justify-between gap-2">
+        <label class="flex-1 text-center rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs font-bold py-2 cursor-pointer">
+          Import Backup (.json)
+          <input type="file" id="importJsonInput" accept=".json" class="hidden" />
+        </label>
+        <button type="button" id="resetAllBtn" class="px-3.5 rounded-xl bg-rose-100 dark:bg-rose-500/20 text-rose-700 dark:text-rose-300 text-xs font-extrabold py-2">Reset Data</button>
+      </div>
+      <textarea id="syncPasteBox" rows="3" placeholder="Paste Sync Code here..." class="w-full rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-700 p-2.5 text-xs focus:border-indigo-500 focus:outline-none"></textarea>
+      <button type="button" id="applySyncBtn" class="w-full rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold py-2.5">Restore Progress</button>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="hidden fixed bottom-20 lg:bottom-6 right-4 z-50 rounded-xl bg-slate-900 dark:bg-white text-white dark:text-slate-900 px-4 py-2.5 text-xs font-bold shadow-xl"></div>
+
+  <script>
+    // =========================================================================
+    // 1. COMPLETE SSC A-TO-Z SYLLABUS (Maths, Reasoning, English, GS, 30 Static GK)
+    // =========================================================================
+    const SYLLABUS_DATA = {
+      'Maths': [
+        'Percentage', 'Ratio & Proportion', 'Profit, Loss & Discount', 'SI & CI', 'Average', 'Mixture & Alligation',
+        'Time & Work / Pipes', 'Time, Speed & Distance', 'Boat & Stream', 'Number System & LCM/HCF',
+        'Simplification & Surds', 'Algebra', 'Geometry (Lines, Triangles, Circles)', 'Trigonometry & Heights',
+        'Mensuration 2D & 3D', 'Coordinate Geometry', 'Data Interpretation (DI)', 'Probability & Statistics (Mains Tier-2)'
+      ],
+      'Reasoning': [
+        'Analogy & Classification', 'Number & Alphabet Series', 'Coding-Decoding', 'Syllogism',
+        'Blood Relation', 'Direction & Distance', 'Order & Ranking', 'Seating Arrangement & Puzzles',
+        'Venn Diagrams', 'Missing Number', 'Mathematical Operations', 'Dice & Cube',
+        'Mirror, Water & Paper Folding', 'Counting Figures', 'Statement & Conclusion', 'Critical Reasoning & Assumptions (Mains Tier-2)'
+      ],
+      'English': [
+        'Subject-Verb Agreement', 'Tenses & Conditionals', 'Prepositions & Conjunctions', 'Active & Passive Voice',
+        'Direct & Indirect Narration', 'Error Spotting & Sentence Improvement', 'Synonyms & Antonyms',
+        'One Word Substitution (OWS)', 'Idioms & Phrases', 'Spelling Errors', 'Cloze Test Mastery',
+        'Para Jumbles (PQRS)', 'Reading Comprehension (Pre + Mains 45-Q Level)'
+      ],
+      'General Studies': [
+        'Ancient & Medieval History', 'Modern History (1857–1947)', 'Indian Polity & Constitution',
+        'Indian & World Geography', 'Physics (Everyday Science)', 'Chemistry (Formulas & Reactions)',
+        'Biology (Human Body & Diseases)', 'Indian Economy & Five-Year Plans', 'Computer Basics', 'Current Affairs (Last 6 Months)'
+      ],
+      'Static GK (30 Ch)': [
+        'Classical & Folk Dances', 'Musical Instruments & Maestros', 'Fairs & Festivals of India', 'Temples & Architecture',
+        'National Parks & Wildlife Sanctuaries', 'Biosphere Reserves & Tiger Reserves', 'Rivers, Origins & Tributaries', 'Dams & Lakes of India',
+        'UNESCO World Heritage Sites', 'Padma, Bharat Ratna & Nobel Awards', 'Books & Authors (Classic + Modern)', 'Important Days & Themes',
+        'International Organizations & HQs', 'Sports Cups, Trophies & Terms', 'Census 2011 Complete Data', 'First in India (Male & Female)',
+        'Indian States, Capitals & Tribes', 'Classical Languages & Constitutional Schedules', 'Major Mountain Passes & Peaks', 'Nuclear & Thermal Power Plants',
+        'Airports, Seaports & Stadiums', 'Important Battles & Treaties', 'Social Reformers & Movements', 'Space (ISRO) & Defence Exercises',
+        'Important Schemes & Ministries', 'Paintings & Handicrafts (GI Tags)', 'Vitamins, Diseases & Scientific Instruments', 'Countries, Capitals & Currencies',
+        'Famous Sobriquets & Cities on Rivers', 'Superlatives (Longest/Largest/Highest)'
+      ],
+      'Computer & Typing (Mains)': [
+        'Computer Basics, CPU, Memory & Input/Output', 'MS Word & MS Excel Formulas (Tier-2 High Yield)',
+        'MS PowerPoint & Keyboard Shortcuts', 'Networking, Protocols, Email & Internet',
+        'Cyber Security, Malware, Viruses & Firewalls', 'DEST Typing Speed Mastery (27–35 WPM Drill)'
+      ]
+    };
+
+    const ALL_CHAPTERS = [];
+    Object.entries(SYLLABUS_DATA).forEach(([subj, list]) => {
+      list.forEach((name, idx) => {
+        ALL_CHAPTERS.push({ id: `${subj.slice(0,3).toLowerCase()}_${idx}`, subj, name });
+      });
+    });
+
+    // 200-Day Beginner Blueprint Generator (Deterministic, Complete Coverage)
+    const ROADMAP_PHASES = [
+      { id: 'p1', label: 'Phase 1: Days 1–120 (Core Syllabus)', start: 1, end: 120 },
+      { id: 'p2', label: 'Phase 2: Days 121–160 (PYQs & Sectional)', start: 121, end: 160 },
+      { id: 'p3', label: 'Phase 3: Days 161–200 (Full Mocks & Revision)', start: 161, end: 200 }
+    ];
+
+    function getDayRoadmap(dayNum) {
+      const mList = SYLLABUS_DATA['Maths'];
+      const rList = SYLLABUS_DATA['Reasoning'];
+      const eList = SYLLABUS_DATA['English'];
+      const gList = SYLLABUS_DATA['General Studies'];
+      const sList = SYLLABUS_DATA['Static GK (30 Ch)'];
+      if (dayNum <= 120) {
+        return {
+          day: dayNum,
+          phase: 'Foundation',
+          maths: mList[Math.floor((dayNum - 1) / 7) % mList.length],
+          reas: rList[Math.floor((dayNum - 1) / 8) % rList.length],
+          eng: eList[Math.floor((dayNum - 1) / 9) % eList.length] + ' + 20 Vocab',
+          gs: `${gList[Math.floor((dayNum - 1) / 12) % gList.length]} • Static: ${sList[(dayNum - 1) % sList.length]}`
+        };
+      }
+      if (dayNum <= 160) {
+        return {
+          day: dayNum,
+          phase: 'PYQ & Sectional',
+          maths: `50 PYQs: ${mList[(dayNum - 1) % mList.length]}`,
+          reas: `25-Q Sectional Test (${rList[(dayNum - 1) % rList.length]})`,
+          eng: `2 Cloze Tests + 25 Vocab PYQs`,
+          gs: `Static Ch. Revision: ${sList[(dayNum - 1) % sList.length]} + 50 GS PYQs`
+        };
+      }
+      return {
+        day: dayNum,
+        phase: 'Pre + Mains Final Lap',
+        maths: dayNum % 2 === 0 ? 'Full Tier-2 Mains Mock (Sec-1 Maths/Reas) + Analysis' : 'Full Tier-1 Pre Mock (60m) + 20m Maths Analysis',
+        reas: 'Wrong Reasoning + Critical Reasoning Qs Re-Solve',
+        eng: 'Mains-Level 2 RCs + Cloze Test + Vocab Error Notebook',
+        gs: `Static (${sList[(dayNum - 1) % sList.length]}) + Mains Computer (20m) + 15m Typing Drill`
+      };
+    }
+
+    const TOPPER_PACERS = [
+      { name: 'Aarav Sharma', tag: 'SSC CGL AIR-12 Pacer', pts: 650, badge: '178/200' },
+      { name: 'Riya Verma', tag: 'SSC CGL Ranker', pts: 560, badge: '172/200' },
+      { name: 'Karan Singh', tag: 'SSC CHSL Topper', pts: 480, badge: '167/200' },
+      { name: 'Sneha Gupta', tag: 'CGL Tier-2 Mode', pts: 400, badge: '161/200' },
+      { name: 'Vikram Yadav', tag: 'Consistent Grinder', pts: 320, badge: '155/200' },
+      { name: 'Pooja Nair', tag: 'Static GK Master', pts: 240, badge: '148/200' },
+      { name: 'Rohit Meena', tag: 'PYQ Warrior', pts: 160, badge: '140/200' },
+      { name: 'Anjali Patel', tag: 'Steady Climber', pts: 90, badge: '132/200' },
+      { name: 'Harsh Kumar', tag: 'Starter', pts: 40, badge: '120/200' }
+    ];
+
+    const DEFAULT_REWARDS = [
+      { id: 'r1', title: '15-Min Chai / Music Break', cost: 100, icon: '☕' },
+      { id: 'r2', title: '30-Min Chill / YouTube Break', cost: 220, icon: '🎬' },
+      { id: 'r3', title: 'Favorite Snack / Treat', cost: 350, icon: '🍕' },
+      { id: 'r4', title: '1 Full Movie / Match Highlights', cost: 600, icon: '🏏' }
+    ];
+
+    // =========================================================================
+    // 2. STATE & DUAL-LAYER PERSISTENCE (localStorage + IndexedDB)
+    // =========================================================================
+    const STORE_KEY = 'ssc_os_dsheoran5_v1';
+    const IDB_NAME = 'ssc_os_db_v1';
+
+    function defaultState() {
+      return {
+        onboarded: false,
+        darkMode: false,
+        activeNav: 'today',
+        sylMode: 'chapters',
+        sylFilter: 'All',
+        roadmapPhase: 'p1',
+        profile: {
+          name: '',
+          exam: 'SSC CGL 2026–27',
+          track: 'Pre + Mains Integrated',
+          examDate: '',
+          stage: 'beginner',
+          batch: 'Self Study / YouTube',
+          batchHrs: 3,
+          shift: 'Daytime (9 AM Start)',
+          weakSubject: 'Quantitative Aptitude (Maths)',
+          dailyHours: 8
+        },
+        todayTasks: [],
+        batchChecks: { video: false, notes: false, sheet: false },
+        chapterStatus: {}, // 0 = pending, 1 = done, 2 = revised
+        roadmapDone: {},   // { [dayNum]: true }
+        mocks: [],         // [{ id, name, math, reas, eng, gk, total, date }]
+        mistakes: [],      // [{ id, subj, note, fixed }]
+        ytVideos: [],      // [{ id, ytId, title, url, secs }]
+        spentCoins: 0,
+        customRewards: [],
+        unlockedBadges: {},
+        activeDaysCount: 1,
+        lastActiveDate: new Date().toISOString().slice(0, 10),
+        updatedAt: Date.now()
+      };
+    }
+
+    function mergeState(parsed) {
+      const base = defaultState();
+      return {
+        ...base,
+        ...(parsed || {}),
+        profile: { ...base.profile, ...((parsed && parsed.profile) || {}) },
+        batchChecks: { ...base.batchChecks, ...((parsed && parsed.batchChecks) || {}) }
+      };
+    }
+
+    let state = defaultState();
+    try {
+      const raw = localStorage.getItem(STORE_KEY);
+      if (raw) state = mergeState(JSON.parse(raw));
+    } catch (e) {}
+
+    function idbSync(saveObj) {
+      try {
+        if (!window.indexedDB) return;
+        const req = indexedDB.open(IDB_NAME, 1);
+        req.onupgradeneeded = () => {
+          if (!req.result.objectStoreNames.contains('kv')) req.result.createObjectStore('kv');
+        };
+        req.onsuccess = () => {
+          const db = req.result;
+          const tx = db.transaction('kv', saveObj ? 'readwrite' : 'readonly');
+          const store = tx.objectStore('kv');
+          if (saveObj) {
+            store.put(saveObj, STORE_KEY);
+          } else {
+            const g = store.get(STORE_KEY);
+            g.onsuccess = () => {
+              if (g.result && (!state.updatedAt || (g.result.updatedAt && g.result.updatedAt > state.updatedAt))) {
+                state = mergeState(g.result);
+                applyTheme();
+                renderAll();
+              }
+            };
+          }
+        };
+      } catch (e) {}
+    }
+
+    function esc(s) {
+      return String(s == null ? '' : s)
+        .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+    }
+
+    function saveState() {
+      const todayIso = new Date().toISOString().slice(0, 10);
+      if (state.lastActiveDate && state.lastActiveDate !== todayIso) {
+        state.activeDaysCount = (state.activeDaysCount || 1) + 1;
+      }
+      state.lastActiveDate = todayIso;
+      state.updatedAt = Date.now();
+      try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch (e) {}
+      idbSync(state);
+      const t = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+      const el = document.getElementById('savePillText');
+      if (el) el.textContent = `Saved ${t}`;
+    }
+
+    // =========================================================================
+    // 3. STAGE-SPECIFIC DAILY PLAN GENERATOR (Beginner / Intermediate / Final)
+    // =========================================================================
+    function generateTasksForProfile(p) {
+      const tasks = [];
+      const bHrs = Number(p.batchHrs) || 0;
+      if (p.stage === 'beginner') {
+        if (bHrs > 0) tasks.push({ id: 't_batch', time: 'Slot 1', title: `Attend ${p.batch} Classes (${bHrs}h) + Class Notes`, tag: 'Batch', done: false });
+        tasks.push(
+          { id: 't_m', time: '1.5 hrs', title: 'Maths Concept + 25 Basic PYQs (Follow 200-Day Plan)', tag: 'Maths', done: false },
+          { id: 't_e', time: '1 hr', title: 'English Grammar 1 Rule Set + 20 Daily Vocab (OWS/Idioms)', tag: 'English', done: false },
+          { id: 't_r', time: '45 min', title: 'Reasoning 1 Topic Concept + 25 Practice Qs', tag: 'Reasoning', done: false },
+          { id: 't_g', time: '1 hr', title: 'GS Core Topic + 1 Static GK Chapter (Active Recall)', tag: 'GS/Static', done: false },
+          { id: 't_w', time: '45 min', title: `Weak Area (${p.weakSubject}) + 15m Mains Computer/Typing`, tag: 'Revision', done: false }
+        );
+      } else if (p.stage === 'intermediate') {
+        tasks.push(
+          { id: 't_syl3', time: 'Flexible 3 hrs', title: `Remaining Syllabus Block (3h — ${p.batch !== 'Self Study / YouTube' ? p.batch : 'Self Study'})`, tag: 'Syllabus', done: false },
+          { id: 't_rev1', time: '1 hr', title: 'Fixed Revision 1: Maths Formulas + 30 Mixed PYQs', tag: 'Maths', done: false },
+          { id: 't_rev2', time: '1 hr', title: 'Fixed Revision 2: English Vocab (50 words) + 2 Cloze Tests', tag: 'English', done: false },
+          { id: 't_rev3', time: '1 hr', title: 'Fixed Revision 3: GS + 1 Static GK Chapter Revision', tag: 'GS/Static', done: false },
+          { id: 't_mock', time: '45 min', title: `Sectional Mock (${p.track}) + 15m Mains Computer/Typing`, tag: 'Mock', done: false }
+        );
+      } else {
+        tasks.push(
+          { id: 't_fm', time: p.track === 'Tier-2 (Mains) Special' ? '2h 15m' : '60 min', title: `Full ${p.exam} ${p.track === 'Tier-2 (Mains) Special' ? 'Tier-2 Mains' : 'Pre / Mains'} Mock Test`, tag: 'Mock', done: false },
+          { id: 't_an', time: '60 min', title: 'Deep 60-Min Mock Analysis + Log All Wrong Qs in Notebook', tag: 'Revision', done: false },
+          { id: 't_yt', time: '2 hrs', title: `YouTube One-Shot Marathon Revision (${p.weakSubject} / PYQs)`, tag: 'Revision', done: false },
+          { id: 't_sgk', time: '1 hr', title: 'Rapid Static GK (2 Chapters) + Last 6 Months Current Affairs', tag: 'GS/Static', done: false },
+          { id: 't_err', time: '45 min', title: 'Re-solve Mistake Notebook + Vocab & Maths Formula Sheet', tag: 'Maths', done: false }
+        );
+      }
+      return tasks;
+    }
+
+    function getStageMeta(p) {
+      if (p.stage === 'beginner') {
+        return {
+          badge: 'Beginner • 200-Day Blueprint',
+          title: 'Foundation Mode: Zero Se Selection Tak (200 Days)',
+          desc: `Daily ${p.dailyHours}h balanced split across Maths, Reasoning, English, GS & Static GK. Apni ${p.batch} classes complete karke Syllabus tab me 200-Day Plan tick karte jao!`,
+          rules: [
+            '• Pehle 120 din sirf concepts + notes + basic PYQs pe focus karo — full mocks ki jaldi mat karo.',
+            '• Har roz 20 English Vocab + 1 Static GK chapter compulsory rakho (200 din me 4,000 words!).',
+            `• Weak Subject (${p.weakSubject}) ko daily 45 min extra time do.`
+          ]
+        };
+      }
+      if (p.stage === 'intermediate') {
+        return {
+          badge: 'Intermediate • Hybrid Engine',
+          title: '3-Hour Syllabus + Fixed Daily Revision Mode',
+          desc: `Bacha hua syllabus apne flexible 3-hour slot me khatam karo, aur baaki time humara fixed Revision Timetable (Formulas, Vocab, GS/Static + Sectional Mocks) follow karo.`,
+          rules: [
+            '• Syllabus tab me jo chapters ho chuke hain unhe "Done" tick karo taaki exact % left dikhe.',
+            '• Har roz 3 ghante naya syllabus + 3 ghante revision — bina revision ke purana bhool jaoge.',
+            '• Alternate days pe sectional mock dekar Mistakes tab me har galti note karo.'
+          ]
+        };
+      }
+      return {
+        badge: 'Final Phase • Ranker Lap',
+        title: 'Full Mock + 60-Min Analysis + YouTube Marathon Mode',
+        desc: `Ab naye heavy chapters nahi! Roz 1 Full Mock + 60-min deep analysis + Mocks & YT tab me One-Shot Revision marathons chalao.`,
+        rules: [
+          '• Mock dene se zyada zaroori 60-min analysis hai — har wrong Q ko Mistake Notebook me daalo.',
+          '• Weak chapters ko YouTube One-Shot revision player me 1.5x pe revise karo.',
+          '• Exam ke aakhri 30 din me Static GK + Vocab + Maths formulas roz revise karo.'
+        ]
+      };
+    }
+
+    // =========================================================================
+    // 4. GAMIFICATION & ANALYTICS ENGINE
+    // =========================================================================
+    function computeMetrics() {
+      const doneCh = ALL_CHAPTERS.filter(c => (state.chapterStatus[c.id] || 0) >= 1).length;
+      const revCh = ALL_CHAPTERS.filter(c => (state.chapterStatus[c.id] || 0) === 2).length;
+      const sylPct = Math.round((doneCh / ALL_CHAPTERS.length) * 100);
+      const tDone = state.todayTasks.filter(t => t.done).length;
+      const tTotal = state.todayTasks.length || 1;
+      const todayPct = Math.round((tDone / tTotal) * 100);
+      const batchDone = Object.values(state.batchChecks).filter(Boolean).length;
+      const watchMins = Math.floor(state.ytVideos.reduce((a, v) => a + (v.secs || 0), 0) / 60);
+      const fixedErrs = state.mistakes.filter(m => m.fixed).length;
+      const roadDone = Object.values(state.roadmapDone).filter(Boolean).length;
+
+      const todayPts = (tDone * 45) + (batchDone * 30) + (watchMins * 2) + (state.mocks.length * 50) + (fixedErrs * 25);
+      const totalXp = todayPts + (doneCh * 20) + (revCh * 15) + (roadDone * 30);
+      const coins = Math.max(0, Math.floor(totalXp / 3) - (state.spentCoins || 0));
+
+      const board = [
+        ...TOPPER_PACERS.map(p => ({ ...p, isUser: false })),
+        { name: `${state.profile.name || 'You'} (Live)`, tag: `${state.profile.exam} • ${sylPct}% Syllabus`, pts: todayPts, badge: state.mocks.length ? `${state.mocks[0].total}/200` : 'Active', isUser: true }
+      ].sort((a, b) => b.pts - a.pts);
+
+      const rank = board.findIndex(x => x.isUser) + 1;
+
+      const badges = [
+        { id: 'b1', title: 'Fast Starter', desc: 'Complete 3 tasks today', icon: '⚡', ok: tDone >= 3 },
+        { id: 'b2', title: 'Syllabus Builder', desc: 'Finish 10+ chapters', icon: '📚', ok: doneCh >= 10 },
+        { id: 'b3', title: 'Revision Pro', desc: 'Revise 5+ chapters', icon: '🔁', ok: revCh >= 5 },
+        { id: 'b4', title: 'Mock Warrior', desc: 'Log 2+ Mock Scores', icon: '📊', ok: state.mocks.length >= 2 },
+        { id: 'b5', title: 'Error Killer', desc: 'Fix 3+ Mistake notes', icon: '🛡️', ok: fixedErrs >= 3 },
+        { id: 'b6', title: 'Top-3 Ranker', desc: 'Hit Top 3 in Arena', icon: '👑', ok: rank <= 3 && todayPts >= 480 }
+      ];
+
+      badges.forEach(b => {
+        if (b.ok && !state.unlockedBadges[b.id]) {
+          state.unlockedBadges[b.id] = true;
+          try { if (typeof confetti === 'function') confetti({ particleCount: 60, spread: 60, origin: { y: 0.7 } }); } catch (e) {}
+          showToast(`Badge Unlocked: ${b.icon} ${b.title}!`);
+        }
+      });
+
+      return { doneCh, revCh, sylPct, tDone, tTotal: state.todayTasks.length, todayPct, todayPts, totalXp, coins, board, rank, badges, roadDone };
+    }
+
+    // =========================================================================
+    // 5. RENDER FUNCTIONS
+    // =========================================================================
+    let mockChartInst = null;
+
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.remove('hidden');
+      clearTimeout(window._tTo);
+      window._tTo = setTimeout(() => el.classList.add('hidden'), 2600);
+    }
+
+    function applyTheme() {
+      document.documentElement.classList.toggle('dark', !!state.darkMode);
+      const btn = document.getElementById('themeToggleBtn');
+      if (btn) btn.innerHTML = state.darkMode ? '<i data-lucide="sun" class="w-4 h-4 text-amber-400"></i>' : '<i data-lucide="moon" class="w-4 h-4"></i>';
+    }
+
+    function renderNav() {
+      document.querySelectorAll('.nav-btn').forEach(btn => {
+        const active = btn.dataset.nav === state.activeNav;
+        btn.className = active
+          ? 'nav-btn w-full flex items-center gap-3 rounded-xl px-3.5 py-2.5 text-sm font-extrabold bg-indigo-600 text-white shadow-md shadow-indigo-500/20 transition'
+          : 'nav-btn w-full flex items-center gap-3 rounded-xl px-3.5 py-2.5 text-sm font-bold text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition';
+      });
+      document.querySelectorAll('.mob-nav-btn').forEach(btn => {
+        const active = btn.dataset.nav === state.activeNav;
+        btn.className = active
+          ? 'mob-nav-btn flex flex-col items-center justify-center py-1.5 rounded-xl text-[10px] font-extrabold text-indigo-600 dark:text-indigo-400 bg-indigo-50 dark:bg-indigo-500/15 transition'
+          : 'mob-nav-btn flex flex-col items-center justify-center py-1.5 rounded-xl text-[10px] font-bold text-slate-500 dark:text-slate-400 transition';
+      });
+      document.querySelectorAll('.app-view').forEach(v => {
+        v.classList.toggle('hidden', v.id !== `view-${state.activeNav}`);
+      });
+    }
+
+    function renderHeaderAndToday() {
+      const p = state.profile;
+      const m = computeMetrics();
+      const stageInfo = getStageMeta(p);
+
+      document.getElementById('topGreeting').textContent = p.name ? `Hi ${p.name} — ${p.exam}` : 'SSC 2026–27 Pre + Mains OS';
+      document.getElementById('topStageBadge').textContent = p.stage.toUpperCase();
+      document.getElementById('topSubline').textContent = `${p.track || 'Pre + Mains Integrated'} • ${p.batch} • ${p.dailyHours}h/day`;
+      document.getElementById('sideExamBadge').textContent = `${p.exam} • ${p.stage.toUpperCase()}`;
+
+      // Countdown
+      let daysLeft = 200;
+      if (p.examDate) {
+        const diff = Math.ceil((new Date(p.examDate).getTime() - Date.now()) / 86400000);
+        daysLeft = Math.max(0, diff);
+      }
+      document.getElementById('kpiDaysLeft').textContent = `${daysLeft}d`;
+      document.getElementById('kpiExamName').textContent = p.exam;
+      document.getElementById('kpiSyllabusPct').textContent = `${m.sylPct}%`;
+      document.getElementById('kpiSyllabusSub').textContent = `${m.doneCh} / ${ALL_CHAPTERS.length} chapters`;
+      document.getElementById('kpiTodayPct').textContent = `${m.todayPct}%`;
+      document.getElementById('kpiTodaySub').textContent = `${m.tDone} / ${m.tTotal} tasks done`;
+      document.getElementById('kpiRank').textContent = `#${m.rank}`;
+      document.getElementById('kpiCoins').textContent = `${m.coins} 🪙`;
+      document.getElementById('kpiStreak').textContent = `${state.activeDaysCount}-day streak`;
+
+      // Stage Banner
+      document.getElementById('stageBannerPill').textContent = stageInfo.badge;
+      document.getElementById('stageBannerTitle').textContent = stageInfo.title;
+      document.getElementById('stageBannerDesc').textContent = stageInfo.desc;
+      document.getElementById('stageRulesList').innerHTML = stageInfo.rules.map(r => `<li>${r}</li>`).join('');
+
+      // Batch Card
+      const bCard = document.getElementById('batchCard');
+      if (Number(p.batchHrs) > 0) {
+        bCard.classList.remove('hidden');
+        document.getElementById('batchTitle').textContent = p.batch;
+        document.getElementById('batchHoursBadge').textContent = `${p.batchHrs} hrs/day • ${p.shift}`;
+        const items = [
+          { k: 'video', label: 'Batch Video Watched' },
+          { k: 'notes', label: 'Class Notes / PDF Revised' },
+          { k: 'sheet', label: 'Practice Sheet Solved' }
+        ];
+        document.getElementById('batchChecklist').innerHTML = items.map(it => {
+          const ok = !!state.batchChecks[it.k];
+          return `
+            <button type="button" data-bchk="${it.k}" class="bchk-btn flex items-center gap-2 rounded-xl border p-2.5 text-xs font-bold text-left transition ${
+              ok ? 'bg-emerald-50 dark:bg-emerald-500/15 border-emerald-400 text-emerald-700 dark:text-emerald-300' : 'bg-slate-50 dark:bg-slate-950 border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300'
+            }">
+              <span class="flex h-4 w-4 shrink-0 items-center justify-center rounded border ${ok ? 'bg-emerald-500 border-emerald-500 text-white' : 'border-slate-400'}">${ok ? '✓' : ''}</span>
+              <span>${it.label}</span>
+            </button>
+          `;
+        }).join('');
+      } else {
+        bCard.classList.add('hidden');
+      }
+
+      // Today's Tasks
+      const tEl = document.getElementById('todayTasksList');
+      tEl.innerHTML = state.todayTasks.map(t => `
+        <div class="flex items-start justify-between gap-2.5 rounded-xl border p-3 transition ${
+          t.done ? 'bg-emerald-50/70 dark:bg-emerald-500/10 border-emerald-300 dark:border-emerald-500/30' : 'bg-slate-50/70 dark:bg-slate-950/70 border-slate-200 dark:border-slate-800'
+        }">
+          <button type="button" data-task-toggle="${t.id}" class="task-toggle-btn flex items-start gap-2.5 text-left flex-1 min-w-0">
+            <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-md border-2 ${
+              t.done ? 'bg-emerald-500 border-emerald-500 text-white font-bold' : 'border-slate-300 dark:border-slate-600'
+            }">${t.done ? '✓' : ''}</span>
+            <div class="min-w-0">
+              <div class="flex flex-wrap items-center gap-1.5">
+                <span class="text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-indigo-100 dark:bg-indigo-500/20 text-indigo-700 dark:text-indigo-300">${t.tag}</span>
+                ${t.time ? `<span class="text-[11px] font-semibold text-slate-500 dark:text-slate-400">${esc(t.time)}</span>` : ''}
+              </div>
+              <div class="text-xs sm:text-sm font-bold mt-1 ${t.done ? 'line-through text-slate-400' : 'text-slate-900 dark:text-white'}">${esc(t.title)}</div>
+            </div>
+          </button>
+          <button type="button" data-task-del="${t.id}" class="task-del-btn text-slate-400 hover:text-rose-500 text-xs p-1">✕</button>
+        </div>
+      `).join('');
+    }
+
+    function renderSyllabus() {
+      document.querySelectorAll('.syl-mode-btn').forEach(btn => {
+        const active = btn.dataset.sylMode === state.sylMode;
+        btn.className = active
+          ? 'syl-mode-btn px-3.5 py-1.5 rounded-lg text-xs font-extrabold bg-white dark:bg-slate-900 text-indigo-600 dark:text-indigo-400 shadow-sm transition'
+          : 'syl-mode-btn px-3.5 py-1.5 rounded-lg text-xs font-bold text-slate-600 dark:text-slate-400 transition';
+      });
+      document.getElementById('sylChaptersWrap').classList.toggle('hidden', state.sylMode !== 'chapters');
+      document.getElementById('sylRoadmapWrap').classList.toggle('hidden', state.sylMode !== 'roadmap');
+
+      if (state.sylMode === 'chapters') {
+        const subjs = ['All', ...Object.keys(SYLLABUS_DATA)];
+        document.getElementById('subjectFilterBar').innerHTML = subjs.map(s => `
+          <button type="button" data-subj="${s}" class="subj-btn shrink-0 px-3 py-1.5 rounded-xl text-xs font-bold border transition ${
+            state.sylFilter === s ? 'bg-indigo-600 text-white border-indigo-600' : 'bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-800'
+          }">${s}</button>
+        `).join('');
+
+        document.getElementById('subjectProgressCards').innerHTML = Object.entries(SYLLABUS_DATA).map(([s, list]) => {
+          const done = list.filter((_, i) => (state.chapterStatus[`${s.slice(0,3).toLowerCase()}_${i}`] || 0) >= 1).length;
+          const pct = Math.round((done / list.length) * 100);
+          return `
+            <div class="rounded-xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-3 shadow-sm">
+              <div class="text-[11px] font-extrabold text-slate-700 dark:text-slate-200 truncate">${s}</div>
+              <div class="text-lg font-display font-extrabold text-indigo-600 dark:text-indigo-400 mt-0.5 tabular-nums">${pct}%</div>
+              <div class="h-1.5 w-full rounded-full bg-slate-100 dark:bg-slate-800 mt-1 overflow-hidden">
+                <div class="h-full bg-emerald-500" style="width:${pct}%"></div>
+              </div>
+              <div class="text-[10px] text-slate-500 mt-1">${done}/${list.length} done</div>
+            </div>
+          `;
+        }).join('');
+
+        const visible = state.sylFilter === 'All' ? ALL_CHAPTERS : ALL_CHAPTERS.filter(c => c.subj === state.sylFilter);
+        document.getElementById('chaptersGrid').innerHTML = visible.map(ch => {
+          const st = state.chapterStatus[ch.id] || 0;
+          const badge = st === 2
+            ? '<span class="text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-700 dark:bg-emerald-500/20 dark:text-emerald-300">Revised ✓</span>'
+            : st === 1
+              ? '<span class="text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-indigo-100 text-indigo-700 dark:bg-indigo-500/20 dark:text-indigo-300">Done</span>'
+              : '<span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-slate-100 text-slate-500 dark:bg-slate-800 dark:text-slate-400">Pending</span>';
+          return `
+            <button type="button" data-ch-id="${ch.id}" class="ch-btn text-left rounded-xl bg-white dark:bg-slate-900 border ${st === 2 ? 'border-emerald-400' : st === 1 ? 'border-indigo-400' : 'border-slate-200/80 dark:border-slate-800'} p-3 flex items-center justify-between gap-2 hover:shadow-sm transition">
+              <div class="min-w-0">
+                <div class="text-[10px] font-bold text-slate-400">${ch.subj}</div>
+                <div class="text-xs sm:text-sm font-bold text-slate-900 dark:text-white truncate mt-0.5">${ch.name}</div>
+              </div>
+              <div class="shrink-0">${badge}</div>
+            </button>
+          `;
+        }).join('');
+      } else {
+        const roadDone = Object.values(state.roadmapDone).filter(Boolean).length;
+        document.getElementById('roadmapProgressBadge').textContent = `${roadDone} / 200 Days`;
+        document.getElementById('roadmapPhasePills').innerHTML = ROADMAP_PHASES.map(ph => `
+          <button type="button" data-rphase="${ph.id}" class="rphase-btn px-3 py-1.5 rounded-xl text-xs font-bold border transition ${
+            state.roadmapPhase === ph.id ? 'bg-indigo-600 text-white border-indigo-600' : 'bg-slate-50 dark:bg-slate-950 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-800'
+          }">${ph.label}</button>
+        `).join('');
+
+        const curPhase = ROADMAP_PHASES.find(x => x.id === state.roadmapPhase) || ROADMAP_PHASES[0];
+        const cards = [];
+        for (let d = curPhase.start; d <= curPhase.end; d++) {
+          const item = getDayRoadmap(d);
+          const done = !!state.roadmapDone[d];
+          cards.push(`
+            <div class="rounded-xl bg-white dark:bg-slate-900 border ${done ? 'border-emerald-400 bg-emerald-50/40 dark:bg-emerald-500/10' : 'border-slate-200/80 dark:border-slate-800'} p-3.5 flex items-start gap-3">
+              <button type="button" data-rday="${d}" class="rday-btn mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-lg border-2 ${done ? 'bg-emerald-500 border-emerald-500 text-white font-bold' : 'border-slate-300 dark:border-slate-600'}">${done ? '✓' : ''}</button>
+              <div class="min-w-0 text-xs space-y-1">
+                <div class="flex items-center gap-2">
+                  <span class="font-display font-extrabold text-sm text-indigo-600 dark:text-indigo-400">Day ${d}</span>
+                  <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">${item.phase}</span>
+                </div>
+                <div class="text-slate-700 dark:text-slate-300"><strong>Maths:</strong> ${item.maths}</div>
+                <div class="text-slate-700 dark:text-slate-300"><strong>Reas:</strong> ${item.reas} • <strong>Eng:</strong> ${item.eng}</div>
+                <div class="text-slate-500 dark:text-slate-400"><strong>GS/Static:</strong> ${item.gs}</div>
+              </div>
+            </div>
+          `);
+        }
+        document.getElementById('roadmapDaysGrid').innerHTML = cards.join('');
+      }
+    }
+
+    function renderMocksAndYt() {
+      const avgPct = state.mocks.length ? (state.mocks.reduce((a, b) => a + ((b.total / (b.maxTotal || 200)) * 100), 0) / state.mocks.length).toFixed(1) : '--';
+      document.getElementById('avgMockBadge').textContent = `Avg Accuracy: ${avgPct}%`;
+
+      // Mock history list (Tier-1 & Tier-2)
+      const mh = document.getElementById('mockHistoryList');
+      mh.innerHTML = state.mocks.length ? state.mocks.map(mk => {
+        const maxT = mk.maxTotal || 200;
+        const isT2 = mk.tier === 'tier2';
+        return `
+        <div class="rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 px-3 py-2 flex items-center justify-between gap-2 text-xs">
+          <div class="min-w-0">
+            <span class="text-[10px] font-extrabold px-1.5 py-0.5 rounded ${isT2 ? 'bg-amber-100 text-amber-800 dark:bg-amber-500/20 dark:text-amber-300' : 'bg-indigo-100 text-indigo-700 dark:bg-indigo-500/20 dark:text-indigo-300'} mr-1.5">${isT2 ? 'MAINS' : 'PRE'}</span>
+            <span class="font-extrabold text-slate-900 dark:text-white">${esc(mk.name)}</span>
+            <span class="text-slate-500 ml-2">M:${mk.math} R:${mk.reas} E:${mk.eng} GK:${mk.gk}${isT2 && mk.comp ? ' C:' + mk.comp : ''}</span>
+          </div>
+          <div class="flex items-center gap-2 shrink-0">
+            <span class="font-black text-indigo-600 dark:text-indigo-400 tabular-nums">${mk.total}/${maxT}</span>
+            <button type="button" data-del-mk="${mk.id}" class="del-mk-btn text-slate-400 hover:text-rose-500">✕</button>
+          </div>
+        </div>
+      `;
+      }).join('') : '<div class="text-xs text-slate-400 text-center py-2">Log your first Tier-1 Pre (/200) or Tier-2 Mains (/390) mock score above!</div>';
+
+      // Chart.js (% Score curve so Pre & Mains plot together cleanly)
+      const canvas = document.getElementById('mockChart');
+      if (canvas && typeof Chart !== 'undefined') {
+        if (mockChartInst) mockChartInst.destroy();
+        const pts = [...state.mocks].reverse();
+        mockChartInst = new Chart(canvas, {
+          type: 'line',
+          data: {
+            labels: pts.length ? pts.map(x => `${x.name} (${x.tier === 'tier2' ? 'T2' : 'T1'})`) : ['Target Baseline'],
+            datasets: [{
+              label: 'Score %',
+              data: pts.length ? pts.map(x => Math.round((x.total / (x.maxTotal || 200)) * 1000) / 10) : [65],
+              borderColor: '#4F46E5',
+              backgroundColor: 'rgba(79, 70, 229, 0.12)',
+              fill: true,
+              tension: 0.3,
+              pointRadius: 4
+            }]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            scales: { y: { min: 0, max: 100, ticks: { callback: v => v + '%' } } },
+            plugins: { legend: { display: false } }
+          }
+        });
+      }
+
+      // Mistakes list
+      const ml = document.getElementById('mistakeList');
+      ml.innerHTML = state.mistakes.length ? state.mistakes.map(err => `
+        <div class="rounded-xl bg-slate-50 dark:bg-slate-950 border ${err.fixed ? 'border-emerald-300 opacity-70' : 'border-slate-200 dark:border-slate-800'} p-2.5 flex items-center justify-between gap-2 text-xs">
+          <div class="min-w-0">
+            <span class="text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-rose-100 dark:bg-rose-500/20 text-rose-700 dark:text-rose-300">${err.subj}</span>
+            <span class="ml-1.5 font-medium ${err.fixed ? 'line-through text-slate-400' : 'text-slate-800 dark:text-slate-200'}">${esc(err.note)}</span>
+          </div>
+          <div class="flex items-center gap-1 shrink-0">
+            <button type="button" data-fix-err="${err.id}" class="fix-err-btn px-2 py-1 rounded-lg text-[10px] font-bold ${err.fixed ? 'bg-emerald-500 text-white' : 'bg-slate-200 dark:bg-slate-800'}">${err.fixed ? 'Fixed ✓' : 'Fix'}</button>
+            <button type="button" data-del-err="${err.id}" class="del-err-btn text-slate-400 hover:text-rose-500 px-1">✕</button>
+          </div>
+        </div>
+      `).join('') : '<div class="text-xs text-slate-400 text-center py-3">No mistakes logged yet — log wrong mock Qs here so you never repeat them!</div>';
+
+      // Saved YouTube revision list
+      const yl = document.getElementById('ytSavedList');
+      yl.innerHTML = state.ytVideos.length ? state.ytVideos.map(v => `
+        <div class="rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 p-2.5 flex items-center justify-between gap-2 text-xs">
+          <div class="min-w-0">
+            <div class="font-bold text-slate-900 dark:text-white truncate">${esc(v.title)}</div>
+            <div class="text-[11px] text-emerald-600 dark:text-emerald-400 font-bold tabular-nums">${Math.floor((v.secs || 0) / 60)}m ${(v.secs || 0) % 60}s watched</div>
+          </div>
+          <div class="flex items-center gap-1 shrink-0">
+            <button type="button" data-open-yt="${v.id}" class="open-yt-btn px-2.5 py-1.5 rounded-lg bg-indigo-600 text-white text-[11px] font-extrabold">▶</button>
+            <button type="button" data-del-yt="${v.id}" class="del-yt-btn text-slate-400 hover:text-rose-500 px-1">✕</button>
+          </div>
+        </div>
+      `).join('') : '<div class="text-xs text-slate-400 text-center py-4">Paste any YouTube revision video above to watch &amp; track active study time here.</div>';
+    }
+
+    function renderArena() {
+      const m = computeMetrics();
+      document.getElementById('arenaMyPts').textContent = `${m.todayPts} pts today`;
+      document.getElementById('shopCoinsBadge').textContent = `${m.coins} 🪙`;
+
+      document.getElementById('arenaLeaderboard').innerHTML = m.board.map((row, i) => {
+        const rk = i + 1;
+        const medal = rk === 1 ? '🥇' : rk === 2 ? '🥈' : rk === 3 ? '🥉' : `#${rk}`;
+        return `
+          <div class="rounded-xl p-3 flex items-center justify-between gap-2 border ${
+            row.isUser ? 'bg-indigo-50 dark:bg-indigo-500/15 border-indigo-500' : 'bg-slate-50 dark:bg-slate-950 border-slate-200 dark:border-slate-800'
+          }">
+            <div class="flex items-center gap-3 min-w-0">
+              <span class="w-7 text-center text-sm font-black">${medal}</span>
+              <div class="min-w-0">
+                <div class="text-xs sm:text-sm font-extrabold ${row.isUser ? 'text-indigo-700 dark:text-indigo-300' : 'text-slate-900 dark:text-white'} truncate">${esc(row.name)}</div>
+                <div class="text-[11px] text-slate-500 truncate">${row.tag}</div>
+              </div>
+            </div>
+            <div class="text-right shrink-0">
+              <div class="text-xs sm:text-sm font-black text-indigo-600 dark:text-indigo-400 tabular-nums">${row.pts} pts</div>
+              <div class="text-[10px] font-bold text-slate-400">${row.badge}</div>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      document.getElementById('arenaBadges').innerHTML = m.badges.map(b => `
+        <div class="rounded-xl p-3 border text-center ${b.ok ? 'bg-emerald-50 dark:bg-emerald-500/15 border-emerald-400' : 'bg-slate-50 dark:bg-slate-950 border-slate-200 dark:border-slate-800 opacity-55'}">
+          <div class="text-2xl">${b.icon}</div>
+          <div class="text-xs font-extrabold mt-1">${b.title}</div>
+          <div class="text-[10px] text-slate-500 mt-0.5">${b.desc}</div>
+        </div>
+      `).join('');
+
+      const rewards = [...DEFAULT_REWARDS, ...(state.customRewards || [])];
+      document.getElementById('shopList').innerHTML = rewards.map(r => {
+        const can = m.coins >= r.cost;
+        return `
+          <div class="rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 p-3 flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2 min-w-0">
+              <span>${r.icon || '🎁'}</span>
+              <div class="min-w-0">
+                <div class="text-xs font-bold truncate">${esc(r.title)}</div>
+                <div class="text-[11px] font-extrabold text-amber-600 dark:text-amber-300">${r.cost} 🪙</div>
+              </div>
+            </div>
+            <button type="button" data-claim-cost="${r.cost}" data-claim-title="${esc(r.title)}" class="claim-btn px-3 py-1.5 rounded-lg text-xs font-extrabold ${can ? 'bg-amber-500 hover:bg-amber-600 text-white' : 'bg-slate-200 dark:bg-slate-800 text-slate-400'}">${can ? 'Claim' : 'Locked'}</button>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderAll() {
+      renderNav();
+      renderHeaderAndToday();
+      if (state.activeNav === 'syllabus') renderSyllabus();
+      if (state.activeNav === 'mocks') renderMocksAndYt();
+      if (state.activeNav === 'arena') renderArena();
+      if (window.lucide) lucide.createIcons();
+    }
+
+    // =========================================================================
+    // 6. FOCUS TIMER & IN-APP YOUTUBE PLAYER
+    // =========================================================================
+    const fTimer = { secs: 3000, total: 3000, running: false, id: null };
+    function fmtTime(s) {
+      const h = Math.floor(s / 3600);
+      const m = Math.floor((s % 3600) / 60);
+      const sc = s % 60;
+      return h > 0 ? `${h}:${String(m).padStart(2,'0')}:${String(sc).padStart(2,'0')}` : `${String(m).padStart(2,'0')}:${String(sc).padStart(2,'0')}`;
+    }
+    function syncTimerUI() {
+      document.getElementById('timerDisplay').textContent = fmtTime(fTimer.secs);
+      document.getElementById('timerBar').style.width = `${(fTimer.secs / (fTimer.total || 1)) * 100}%`;
+      document.getElementById('timerToggleBtn').textContent = fTimer.running ? 'Pause' : 'Start Focus';
+      document.getElementById('timerStateTag').textContent = fTimer.running ? 'Focusing...' : 'Ready';
+    }
+
+    // YouTube IFrame API
+    let ytApiReady = false, ytPlayer = null, activeYtObj = null, ytTick = null;
+    function parseYtId(url) {
+      const ps = [/[?&]v=([a-zA-Z0-9_-]{11})/, /youtu\.be\/([a-zA-Z0-9_-]{11})/, /\/live\/([a-zA-Z0-9_-]{11})/, /\/shorts\/([a-zA-Z0-9_-]{11})/];
+      for (const p of ps) { const m = (url || '').match(p); if (m) return m[1]; }
+      return null;
+    }
+    function openYtModal(vidObj) {
+      activeYtObj = vidObj;
+      document.getElementById('ytModalTitle').textContent = vidObj.title;
+      document.getElementById('ytModalWatch').textContent = fmtTime(vidObj.secs || 0);
+      document.getElementById('ytModal').classList.remove('hidden');
+      document.getElementById('ytMount').innerHTML = '<div id="ytFrameInner" class="w-full h-full"></div>';
+      const boot = () => {
+        try { if (ytPlayer && ytPlayer.destroy) ytPlayer.destroy(); } catch (e) {}
+        ytPlayer = new YT.Player('ytFrameInner', {
+          width: '100%', height: '100%', videoId: vidObj.ytId,
+          playerVars: { autoplay: 1, rel: 0 },
+          events: {
+            onReady: () => { document.getElementById('ytModalState').textContent = 'Ready — Active Watch Tracking ON'; },
+            onStateChange: (ev) => {
+              if (ev.data === YT.PlayerState.PLAYING) {
+                document.getElementById('ytModalState').textContent = 'PLAYING (Counting Watch Time ✓)';
+                clearInterval(ytTick);
+                ytTick = setInterval(() => {
+                  if (!activeYtObj || document.hidden) return;
+                  activeYtObj.secs = (activeYtObj.secs || 0) + 1;
+                  document.getElementById('ytModalWatch').textContent = fmtTime(activeYtObj.secs);
+                  if (activeYtObj.secs % 10 === 0) saveState();
+                }, 1000);
+              } else {
+                clearInterval(ytTick);
+                saveState();
+                document.getElementById('ytModalState').textContent = 'PAUSED (Timer Stopped)';
+              }
+            }
+          }
+        });
+      };
+      if (window.YT && window.YT.Player) return boot();
+      window._ytCbs = window._ytCbs || [];
+      window._ytCbs.push(boot);
+      if (!ytApiReady) {
+        ytApiReady = true;
+        window.onYouTubeIframeAPIReady = () => { (window._ytCbs || []).forEach(fn => fn()); window._ytCbs = []; };
+        const s = document.createElement('script'); s.src = 'https://www.youtube.com/iframe_api'; document.head.appendChild(s);
+      }
+    }
+    function closeYtModal() {
+      clearInterval(ytTick);
+      try { if (ytPlayer && ytPlayer.destroy) ytPlayer.destroy(); } catch (e) {}
+      ytPlayer = null; activeYtObj = null;
+      document.getElementById('ytModal').classList.add('hidden');
+      saveState(); renderAll();
+    }
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden && activeYtObj && ytPlayer) {
+        try { ytPlayer.pauseVideo(); } catch (e) {}
+        clearInterval(ytTick);
+        saveState();
+      }
+    });
+
+    // =========================================================================
+    // 7. ONBOARDING WIZARD LOGIC
+    // =========================================================================
+    let obStep = 1;
+    const OB_TITLES = ['', 'Step 1 of 4 — Identity & Target Exam', 'Step 2 of 4 — Preparation Stage', 'Step 3 of 4 — Coaching / Batch Setup', 'Step 4 of 4 — Weak Subject & Daily Goal'];
+    function showObStep(n) {
+      obStep = n;
+      document.querySelectorAll('.ob-step').forEach(el => el.classList.toggle('hidden', Number(el.dataset.obStep) !== n));
+      document.getElementById('obStepLabel').textContent = OB_TITLES[n];
+      document.getElementById('obStepPct').textContent = `${n * 25}%`;
+      document.getElementById('obProgressBar').style.width = `${n * 25}%`;
+      document.getElementById('obPrevBtn').classList.toggle('invisible', n === 1);
+      document.getElementById('obNextBtn').classList.toggle('hidden', n === 4);
+      document.getElementById('obSubmitBtn').classList.toggle('hidden', n !== 4);
+    }
+    function openOnboarding() {
+      const p = state.profile;
+      document.getElementById('obName').value = p.name || '';
+      document.getElementById('obExam').value = p.exam || 'SSC CGL 2026–27';
+      document.getElementById('obTrack').value = p.track || 'Pre + Mains Integrated';
+      document.getElementById('obDate').value = p.examDate || '';
+      const rad = document.querySelector(`input[name="obStage"][value="${p.stage}"]`);
+      if (rad) rad.checked = true;
+      document.getElementById('obBatchHrs').value = String(p.batchHrs ?? 3);
+      document.getElementById('obShift').value = p.shift || 'Daytime (9 AM Start)';
+      document.getElementById('obWeak').value = p.weakSubject || 'Quantitative Aptitude (Maths)';
+      document.getElementById('obHours').value = String(p.dailyHours || 8);
+      showObStep(1);
+      document.getElementById('onboardingOverlay').classList.remove('hidden');
+      if (window.lucide) lucide.createIcons();
+    }
+
+    document.getElementById('obBatch').addEventListener('change', (e) => {
+      document.getElementById('obCustomBatchWrap').classList.toggle('hidden', e.target.value !== 'Custom');
+    });
+    document.getElementById('obNextBtn').addEventListener('click', () => {
+      if (obStep === 1 && !document.getElementById('obName').value.trim()) {
+        showToast('Please enter your name first!');
+        return;
+      }
+      if (obStep < 4) showObStep(obStep + 1);
+    });
+    document.getElementById('obPrevBtn').addEventListener('click', () => { if (obStep > 1) showObStep(obStep - 1); });
+
+    document.getElementById('onboardingForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const batchSel = document.getElementById('obBatch').value;
+      const customB = document.getElementById('obCustomBatch').value.trim();
+      const stageVal = (document.querySelector('input[name="obStage"]:checked') || {}).value || 'beginner';
+      state.profile = {
+        name: document.getElementById('obName').value.trim() || 'Aspirant',
+        exam: document.getElementById('obExam').value,
+        track: document.getElementById('obTrack').value,
+        examDate: document.getElementById('obDate').value,
+        stage: stageVal,
+        batch: batchSel === 'Custom' ? (customB || 'Custom Batch') : batchSel,
+        batchHrs: Number(document.getElementById('obBatchHrs').value) || 0,
+        shift: document.getElementById('obShift').value,
+        weakSubject: document.getElementById('obWeak').value,
+        dailyHours: Number(document.getElementById('obHours').value) || 8
+      };
+      state.onboarded = true;
+      state.todayTasks = generateTasksForProfile(state.profile);
+      document.getElementById('onboardingOverlay').classList.add('hidden');
+      saveState();
+      renderAll();
+      showToast(`Welcome ${state.profile.name}! Your personalized ${state.profile.exam} OS is ready!`);
+    });
+
+    // =========================================================================
+    // 8. GLOBAL DELEGATED EVENTS
+    // =========================================================================
+    document.addEventListener('click', (e) => {
+      const nav = e.target.closest('[data-nav]');
+      if (nav) { state.activeNav = nav.dataset.nav; saveState(); renderAll(); return; }
+
+      if (e.target.closest('#themeToggleBtn')) {
+        state.darkMode = !state.darkMode; applyTheme(); saveState(); if (window.lucide) lucide.createIcons(); return;
+      }
+      if (e.target.closest('#sideEditProfileBtn') || e.target.closest('#topEditProfileBtn')) { openOnboarding(); return; }
+      if (e.target.closest('#regenPlanBtn')) {
+        state.todayTasks = generateTasksForProfile(state.profile);
+        state.batchChecks = { video: false, notes: false, sheet: false };
+        saveState(); renderAll(); showToast('Today plan refreshed for your stage!'); return;
+      }
+
+      const bchk = e.target.closest('.bchk-btn');
+      if (bchk) {
+        const k = bchk.dataset.bchk;
+        state.batchChecks[k] = !state.batchChecks[k];
+        saveState(); renderAll(); return;
+      }
+
+      const tTog = e.target.closest('.task-toggle-btn');
+      if (tTog) {
+        const t = state.todayTasks.find(x => x.id === tTog.dataset.taskToggle);
+        if (t) t.done = !t.done;
+        saveState(); renderAll(); return;
+      }
+      const tDel = e.target.closest('.task-del-btn');
+      if (tDel) {
+        state.todayTasks = state.todayTasks.filter(x => x.id !== tDel.dataset.taskDel);
+        saveState(); renderAll(); return;
+      }
+
+      // Timer presets & controls
+      const tp = e.target.closest('.t-preset');
+      if (tp) {
+        clearInterval(fTimer.id); fTimer.running = false;
+        fTimer.total = Number(tp.dataset.tSec); fTimer.secs = fTimer.total;
+        document.getElementById('timerPresetLabel').textContent = tp.dataset.tLbl;
+        syncTimerUI(); return;
+      }
+      if (e.target.closest('#timerToggleBtn')) {
+        if (fTimer.running) { clearInterval(fTimer.id); fTimer.running = false; }
+        else {
+          if (fTimer.secs <= 0) fTimer.secs = fTimer.total;
+          fTimer.running = true;
+          fTimer.id = setInterval(() => {
+            fTimer.secs = Math.max(0, fTimer.secs - 1); syncTimerUI();
+            if (fTimer.secs === 0) { clearInterval(fTimer.id); fTimer.running = false; syncTimerUI(); showToast('Focus Block Complete! 🎉'); }
+          }, 1000);
+        }
+        syncTimerUI(); return;
+      }
+      if (e.target.closest('#timerResetBtn')) { clearInterval(fTimer.id); fTimer.running = false; fTimer.secs = fTimer.total; syncTimerUI(); return; }
+
+      // Syllabus controls
+      const sm = e.target.closest('.syl-mode-btn');
+      if (sm) { state.sylMode = sm.dataset.sylMode; saveState(); renderSyllabus(); return; }
+      const sf = e.target.closest('.subj-btn');
+      if (sf) { state.sylFilter = sf.dataset.subj; renderSyllabus(); return; }
+      const chBtn = e.target.closest('.ch-btn');
+      if (chBtn) {
+        const id = chBtn.dataset.chId;
+        state.chapterStatus[id] = ((state.chapterStatus[id] || 0) + 1) % 3;
+        saveState(); renderAll(); return;
+      }
+      const rp = e.target.closest('.rphase-btn');
+      if (rp) { state.roadmapPhase = rp.dataset.rphase; renderSyllabus(); return; }
+      const rd = e.target.closest('.rday-btn');
+      if (rd) {
+        const d = rd.dataset.rday;
+        state.roadmapDone[d] = !state.roadmapDone[d];
+        saveState(); renderAll(); return;
+      }
+
+      // Mocks, Errors & YT
+      const dmk = e.target.closest('.del-mk-btn');
+      if (dmk) { state.mocks = state.mocks.filter(x => x.id !== dmk.dataset.delMk); saveState(); renderAll(); return; }
+      const ferr = e.target.closest('.fix-err-btn');
+      if (ferr) { const it = state.mistakes.find(x => x.id === ferr.dataset.fixErr); if (it) it.fixed = !it.fixed; saveState(); renderAll(); return; }
+      const derr = e.target.closest('.del-err-btn');
+      if (derr) { state.mistakes = state.mistakes.filter(x => x.id !== derr.dataset.delErr); saveState(); renderAll(); return; }
+      const oyt = e.target.closest('.open-yt-btn');
+      if (oyt) { const v = state.ytVideos.find(x => x.id === oyt.dataset.openYt); if (v) openYtModal(v); return; }
+      const dyt = e.target.closest('.del-yt-btn');
+      if (dyt) { state.ytVideos = state.ytVideos.filter(x => x.id !== dyt.dataset.delYt); saveState(); renderMocksAndYt(); return; }
+      if (e.target.closest('#closeYtModalBtn')) { closeYtModal(); return; }
+
+      // Reward Shop claim
+      const cl = e.target.closest('.claim-btn');
+      if (cl) {
+        const cost = Number(cl.dataset.claimCost) || 0;
+        const title = cl.dataset.claimTitle || 'Reward';
+        const m = computeMetrics();
+        if (m.coins < cost) { showToast(`Need ${cost - m.coins} more 🪙!`); return; }
+        state.spentCoins = (state.spentCoins || 0) + cost;
+        saveState(); renderAll();
+        try { if (typeof confetti === 'function') confetti({ particleCount: 65, spread: 65, origin: { y: 0.7 } }); } catch (e) {}
+        showToast(`Claimed: ${title}! Enjoy guilt-free!`); return;
+      }
+
+      // Sync Modal
+      if (e.target.closest('#openSyncBtn')) { document.getElementById('syncModal').classList.remove('hidden'); return; }
+      if (e.target.closest('#closeSyncBtn')) { document.getElementById('syncModal').classList.add('hidden'); return; }
+      if (e.target.closest('#copySyncBtn')) {
+        const code = 'SSCOS:' + btoa(unescape(encodeURIComponent(JSON.stringify(state))));
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(code).then(() => showToast('Sync Code copied!')).catch(() => showToast('Copy blocked — select manually.'));
+        } else {
+          const ta = document.createElement('textarea'); ta.value = code; document.body.appendChild(ta); ta.select();
+          try { document.execCommand('copy'); showToast('Sync Code copied!'); } catch (err) {}
+          ta.remove();
+        }
+        return;
+      }
+      if (e.target.closest('#applySyncBtn')) {
+        const raw = (document.getElementById('syncPasteBox').value || '').trim();
+        try {
+          const b64 = raw.startsWith('SSCOS:') ? raw.slice(6) : raw;
+          state = mergeState(JSON.parse(decodeURIComponent(escape(atob(b64)))));
+          saveState(); applyTheme(); renderAll();
+          document.getElementById('syncModal').classList.add('hidden');
+          showToast('Progress restored successfully!');
+        } catch (err) { showToast('Invalid Sync Code!'); }
+        return;
+      }
+      if (e.target.closest('#downloadJsonBtn')) {
+        const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
+        const u = URL.createObjectURL(blob);
+        const a = document.createElement('a'); a.href = u; a.download = 'ssc_study_os_backup.json';
+        document.body.appendChild(a); a.click(); a.remove(); URL.revokeObjectURL(u);
+        showToast('Backup JSON downloaded!'); return;
+      }
+      if (e.target.closest('#resetAllBtn')) {
+        const btn = document.getElementById('resetAllBtn');
+        if (btn.dataset.armed !== '1') {
+          btn.dataset.armed = '1';
+          btn.textContent = 'Confirm Wipe?';
+          showToast('Click "Confirm Wipe?" again to reset all data.');
+          setTimeout(() => { btn.dataset.armed = '0'; btn.textContent = 'Reset Data'; }, 4000);
+          return;
+        }
+        btn.dataset.armed = '0'; btn.textContent = 'Reset Data';
+        state = defaultState(); saveState(); applyTheme();
+        document.getElementById('syncModal').classList.add('hidden');
+        openOnboarding(); showToast('All data reset cleanly.'); return;
+      }
+    });
+
+    // Forms
+    document.getElementById('addTaskForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const title = document.getElementById('newTaskTitle').value.trim();
+      if (!title) return;
+      state.todayTasks.push({
+        id: 't_' + Date.now(),
+        time: document.getElementById('newTaskTime').value.trim() || 'Flexible',
+        title,
+        tag: document.getElementById('newTaskTag').value,
+        done: false
+      });
+      document.getElementById('newTaskTitle').value = '';
+      document.getElementById('newTaskTime').value = '';
+      saveState(); renderAll();
+    });
+
+    document.getElementById('mkTier').addEventListener('change', (e) => {
+      const isT2 = e.target.value === 'tier2';
+      document.getElementById('mkMath').placeholder = isT2 ? 'Maths /90' : 'Maths /50';
+      document.getElementById('mkReas').placeholder = isT2 ? 'Reas /90' : 'Reas /50';
+      document.getElementById('mkEng').placeholder = isT2 ? 'Eng /135' : 'Eng /50';
+      document.getElementById('mkGk').placeholder = isT2 ? 'GK /75' : 'GK /50';
+      document.getElementById('mkComp').classList.toggle('hidden', !isT2);
+    });
+
+    document.getElementById('mockForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const tier = document.getElementById('mkTier').value;
+      const maxTotal = tier === 'tier2' ? 390 : 200;
+      const m = Number(document.getElementById('mkMath').value) || 0;
+      const r = Number(document.getElementById('mkReas').value) || 0;
+      const en = Number(document.getElementById('mkEng').value) || 0;
+      const g = Number(document.getElementById('mkGk').value) || 0;
+      const comp = tier === 'tier2' ? (Number(document.getElementById('mkComp').value) || 0) : 0;
+      const total = Math.round((m + r + en + g) * 10) / 10;
+      state.mocks.unshift({ id: 'mk_' + Date.now(), tier, maxTotal, name: document.getElementById('mkName').value.trim(), math: m, reas: r, eng: en, gk: g, comp, total });
+      e.target.reset();
+      document.getElementById('mkComp').classList.add('hidden');
+      saveState(); renderAll(); showToast(`Mock logged: ${total}/${maxTotal}!`);
+    });
+
+    document.getElementById('mistakeForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const note = document.getElementById('errNote').value.trim();
+      if (!note) return;
+      state.mistakes.unshift({ id: 'err_' + Date.now(), subj: document.getElementById('errSubj').value, note, fixed: false });
+      document.getElementById('errNote').value = '';
+      saveState(); renderAll();
+    });
+
+    document.getElementById('ytAddForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const url = document.getElementById('ytUrl').value.trim();
+      const ytId = parseYtId(url);
+      if (!ytId) { showToast('Valid YouTube link paste karo!'); return; }
+      const obj = { id: 'yt_' + Date.now(), ytId, title: document.getElementById('ytTitle').value.trim() || `Revision Video (${ytId})`, url, secs: 0 };
+      state.ytVideos.unshift(obj);
+      e.target.reset();
+      saveState(); renderMocksAndYt(); openYtModal(obj);
+    });
+
+    document.getElementById('addRewardForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const title = document.getElementById('newRewTitle').value.trim();
+      if (!title) return;
+      state.customRewards.push({ id: 'cr_' + Date.now(), title, cost: Math.max(50, Number(document.getElementById('newRewCost').value) || 200), icon: '🌟' });
+      document.getElementById('newRewTitle').value = '';
+      saveState(); renderArena();
+    });
+
+    document.getElementById('importJsonInput').addEventListener('change', (e) => {
+      const f = e.target.files && e.target.files[0];
+      if (!f) return;
+      const r = new FileReader();
+      r.onload = () => {
+        try {
+          state = mergeState(JSON.parse(r.result));
+          saveState(); applyTheme(); renderAll();
+          document.getElementById('syncModal').classList.add('hidden');
+          showToast('Backup JSON restored 100%!');
+        } catch (err) { showToast('Invalid JSON backup file!'); }
+      };
+      r.readAsText(f); e.target.value = '';
+    });
+
+    window.addEventListener('storage', (ev) => {
+      if (ev.key === STORE_KEY && ev.newValue) {
+        try { state = mergeState(JSON.parse(ev.newValue)); applyTheme(); renderAll(); } catch (e) {}
+      }
+    });
+    window.addEventListener('pagehide', () => { try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch (e) {} });
+
+    // Boot
+    applyTheme();
+    syncTimerUI();
+    if (!state.todayTasks.length) state.todayTasks = generateTasksForProfile(state.profile);
+    renderAll();
+    idbSync(null);
+    if (!state.onboarded) openOnboarding();
+  </script>
+
+  <!-- ===================== DIRECT CHECKOUT STICKY BAR ===================== -->
+  <div id="checkoutStickyBar" role="region" aria-label="Direct checkout offers">
+    <div class="emx-bar-inner">
+      <div class="emx-bar-copy">
+        <div class="emx-kicker">2027 Exam Vault</div>
+        <div class="emx-sub">Direct checkout · instant PDF</div>
+      </div>
+      <div class="emx-bar-btns">
+        <a class="emx-cta emx-cta-49" href="https://superprofile.bio/vp/brahmastra-2026" target="_blank" rel="noopener noreferrer">📚 Brahmastra 2027 (₹49)</a>
+        <a class="emx-cta emx-cta-99" href="https://superprofile.bio/vp/ssc-selection-combo-2026" target="_blank" rel="noopener noreferrer">🔥 All-3 Combo (₹99)</a>
+      </div>
+      <button type="button" id="checkoutBarClose" class="emx-close" aria-label="Dismiss checkout bar" title="Dismiss">×</button>
+    </div>
+  </div>
+
+  <script id="checkoutStickyBarScript">
+    (function () {
+      var STORAGE_KEY = 'emxCheckoutBarDismissed';
+      var bar = document.getElementById('checkoutStickyBar');
+      if (!bar) return;
+      var closeBtn = document.getElementById('checkoutBarClose');
+      function isDismissed() {
+        try { return sessionStorage.getItem(STORAGE_KEY) === '1'; } catch (e) { return false; }
+      }
+      function layout() {
+        if (isDismissed()) {
+          bar.style.display = 'none';
+          document.body.style.paddingBottom = '';
+          return;
+        }
+        bar.style.display = 'block';
+        var isMobile = window.innerWidth < 1024;
+        var nav = document.querySelector('nav[aria-label="Mobile Navigation"]');
+        var offset = 12;
+        if (isMobile && nav) {
+          var navRect = nav.getBoundingClientRect();
+          offset = Math.max(10, Math.round(navRect.height) + 8);
+        }
+        bar.style.bottom = offset + 'px';
+        var barH = bar.offsetHeight || 62;
+        document.body.style.paddingBottom = (barH + offset + (isMobile ? 10 : 12)) + 'px';
+      }
+      if (closeBtn) {
+        closeBtn.addEventListener('click', function () {
+          try { sessionStorage.setItem(STORAGE_KEY, '1'); } catch (e) {}
+          layout();
+        });
+      }
+      window.addEventListener('resize', layout);
+      window.addEventListener('orientationchange', function () { setTimeout(layout, 150); });
+      window.addEventListener('load', layout);
+      layout();
+      if (window.requestAnimationFrame) requestAnimationFrame(layout);
+      setTimeout(layout, 250);
+    })();
+  </script>
+
+</body>
+</html>
